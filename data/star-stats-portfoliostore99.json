@@ -1,23 +1,23 @@
 {
   "owner": "PortfolioStore99",
-  "generated": "2026-11-28",
+  "generated": "2026-11-29",
   "totals": {
-    "stars": 150,
+    "stars": 149,
     "repositories": 2,
     "starred_repositories": 2
   },
   "top_repository": {
     "name": "PortfolioStore99-Promotional",
-    "stars": 149
+    "stars": 148
   },
   "change": {
-    "since": "2026-11-27",
-    "stars": 5
+    "since": "2026-11-28",
+    "stars": -1
   },
   "repositories": [
     {
       "name": "PortfolioStore99-Promotional",
-      "stars": 149
+      "stars": 148
     },
     {
       "name": ".github",
@@ -96,6 +96,10 @@
     {
       "date": "2026-11-28",
       "stars": 150
+    },
+    {
+      "date": "2026-11-29",
+      "stars": 149
     }
   ]
 }

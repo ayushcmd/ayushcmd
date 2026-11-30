@@ -2,8 +2,8 @@
   "owner": "ayushcmd",
   "generated": "2026-11-30",
   "totals": {
-    "stars": 656,
-    "repositories": 41,
+    "stars": 703,
+    "repositories": 42,
     "starred_repositories": 40
   },
   "top_repository": {
@@ -12,7 +12,7 @@
   },
   "change": {
     "since": "2026-11-29",
-    "stars": 0
+    "stars": 47
   },
   "repositories": [
     {
@@ -21,11 +21,15 @@
     },
     {
       "name": "cloud_monitor",
-      "stars": 84
+      "stars": 85
     },
     {
       "name": "atmos-grid",
-      "stars": 64
+      "stars": 69
+    },
+    {
+      "name": "go-green",
+      "stars": 46
     },
     {
       "name": "open-workers",
@@ -36,8 +40,8 @@
       "stars": 40
     },
     {
-      "name": "go-green",
-      "stars": 29
+      "name": "octoverse-2026",
+      "stars": 36
     },
     {
       "name": "rob-links",
@@ -66,10 +70,6 @@
     {
       "name": "air-atlas",
       "stars": 14
-    },
-    {
-      "name": "octoverse-2026",
-      "stars": 12
     },
     {
       "name": "pdfkholo",
@@ -178,6 +178,10 @@
     {
       "name": "pare",
       "stars": 0
+    },
+    {
+      "name": "portfolio",
+      "stars": 0
     }
   ],
   "history": [
@@ -259,7 +263,7 @@
     },
     {
       "date": "2026-11-30",
-      "stars": 656
+      "stars": 703
     }
   ]
 }

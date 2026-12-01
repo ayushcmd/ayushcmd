@@ -1,9 +1,9 @@
 {
-  "generated": "2026-11-30",
+  "generated": "2026-12-01",
   "totals": {
-    "authored_lines": 401121,
-    "live_lines": 367997,
-    "authored_last_30_days": 215146,
+    "authored_lines": 408568,
+    "live_lines": 374873,
+    "authored_last_30_days": 221190,
     "repositories": 45,
     "public": 38,
     "private": 7
@@ -22,6 +22,12 @@
       "authored_lines": 37146
     },
     {
+      "name": "AyushLM",
+      "private": false,
+      "live_lines": 32840,
+      "authored_lines": 35270
+    },
+    {
       "name": "OpenNotetaker",
       "private": false,
       "live_lines": 26532,
@@ -30,12 +36,6 @@
     {
       "name": "private-project-1",
       "private": true,
-      "live_lines": 25964,
-      "authored_lines": 27823
-    },
-    {
-      "name": "portfolio",
-      "private": false,
       "live_lines": 17809,
       "authored_lines": 25722
     },
@@ -49,19 +49,19 @@
   "languages": [
     {
       "name": "JavaScript",
-      "lines": 117397
+      "lines": 118163
     },
     {
       "name": "TypeScript",
-      "lines": 109726
+      "lines": 115228
     },
     {
       "name": "Python",
-      "lines": 32997
+      "lines": 33590
     },
     {
       "name": "CSS",
-      "lines": 29377
+      "lines": 29392
     },
     {
       "name": "Java",
@@ -73,10 +73,6 @@
     }
   ],
   "monthly_authored": [
-    {
-      "month": "2025-12",
-      "lines": 0
-    },
     {
       "month": "2026-01",
       "lines": 0
@@ -119,7 +115,11 @@
     },
     {
       "month": "2026-11",
-      "lines": 213743
+      "lines": 219099
+    },
+    {
+      "month": "2026-12",
+      "lines": 2091
     }
   ]
 }

@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-01",
+  "generated": "2026-12-02",
   "totals": {
-    "authored_lines": 408568,
-    "live_lines": 374873,
-    "authored_last_30_days": 221190,
+    "authored_lines": 424194,
+    "live_lines": 384330,
+    "authored_last_30_days": 236816,
     "repositories": 45,
     "public": 38,
     "private": 7
@@ -16,16 +16,16 @@
       "authored_lines": 50657
     },
     {
+      "name": "AyushLM",
+      "private": false,
+      "live_lines": 39340,
+      "authored_lines": 43414
+    },
+    {
       "name": "open-workers",
       "private": false,
       "live_lines": 34333,
       "authored_lines": 37146
-    },
-    {
-      "name": "AyushLM",
-      "private": false,
-      "live_lines": 32840,
-      "authored_lines": 35270
     },
     {
       "name": "OpenNotetaker",
@@ -36,8 +36,8 @@
     {
       "name": "private-project-1",
       "private": true,
-      "live_lines": 17809,
-      "authored_lines": 25722
+      "live_lines": 19488,
+      "authored_lines": 31420
     },
     {
       "name": "arcade-world",
@@ -48,20 +48,20 @@
   ],
   "languages": [
     {
-      "name": "JavaScript",
-      "lines": 118163
+      "name": "TypeScript",
+      "lines": 122815
     },
     {
-      "name": "TypeScript",
-      "lines": 115228
+      "name": "JavaScript",
+      "lines": 118684
     },
     {
       "name": "Python",
-      "lines": 33590
+      "lines": 34505
     },
     {
       "name": "CSS",
-      "lines": 29392
+      "lines": 29805
     },
     {
       "name": "Java",
@@ -115,11 +115,11 @@
     },
     {
       "month": "2026-11",
-      "lines": 219099
+      "lines": 221689
     },
     {
       "month": "2026-12",
-      "lines": 2091
+      "lines": 15127
     }
   ]
 }

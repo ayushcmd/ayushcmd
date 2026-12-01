@@ -18,28 +18,28 @@
   <text x="430" y="21" class="title" text-anchor="middle">Languages · public repository bytes</text>
   <g>
     <circle cx="200" cy="142" r="72" fill="none" stroke="#161b22" stroke-width="24"/>
-    <circle cx="200" cy="142" r="72" fill="none" stroke="#F1E05A" stroke-width="24" stroke-dasharray="224.45 227.94" stroke-dashoffset="-0.00" transform="rotate(-90 200 142)"/>
-    <circle cx="200" cy="142" r="72" fill="none" stroke="#3178C6" stroke-width="24" stroke-dasharray="85.92 366.47" stroke-dashoffset="-227.45" transform="rotate(-90 200 142)"/>
-    <circle cx="200" cy="142" r="72" fill="none" stroke="#3572A5" stroke-width="24" stroke-dasharray="43.92 408.47" stroke-dashoffset="-316.37" transform="rotate(-90 200 142)"/>
-    <circle cx="200" cy="142" r="72" fill="none" stroke="#E34C26" stroke-width="24" stroke-dasharray="21.83 430.56" stroke-dashoffset="-363.29" transform="rotate(-90 200 142)"/>
-    <circle cx="200" cy="142" r="72" fill="none" stroke="#8250DF" stroke-width="24" stroke-dasharray="15.35 437.04" stroke-dashoffset="-388.12" transform="rotate(-90 200 142)"/>
-    <circle cx="200" cy="142" r="72" fill="none" stroke="#7EE787" stroke-width="24" stroke-dasharray="6.03 446.35" stroke-dashoffset="-406.47" transform="rotate(-90 200 142)"/>
-    <circle cx="200" cy="142" r="72" fill="none" stroke="#2EA043" stroke-width="24" stroke-dasharray="5.89 446.50" stroke-dashoffset="-415.50" transform="rotate(-90 200 142)"/>
-    <circle cx="200" cy="142" r="72" fill="none" stroke="#6E7681" stroke-width="24" stroke-dasharray="24.99 427.40" stroke-dashoffset="-424.40" transform="rotate(-90 200 142)"/>
-    <text x="200" y="144" class="big" text-anchor="middle">50%</text>
+    <circle cx="200" cy="142" r="72" fill="none" stroke="#F1E05A" stroke-width="24" stroke-dasharray="219.76 232.63" stroke-dashoffset="-0.00" transform="rotate(-90 200 142)"/>
+    <circle cx="200" cy="142" r="72" fill="none" stroke="#3178C6" stroke-width="24" stroke-dasharray="92.37 360.02" stroke-dashoffset="-222.76" transform="rotate(-90 200 142)"/>
+    <circle cx="200" cy="142" r="72" fill="none" stroke="#3572A5" stroke-width="24" stroke-dasharray="43.89 408.50" stroke-dashoffset="-318.14" transform="rotate(-90 200 142)"/>
+    <circle cx="200" cy="142" r="72" fill="none" stroke="#E34C26" stroke-width="24" stroke-dasharray="21.24 431.15" stroke-dashoffset="-365.03" transform="rotate(-90 200 142)"/>
+    <circle cx="200" cy="142" r="72" fill="none" stroke="#8250DF" stroke-width="24" stroke-dasharray="15.30 437.09" stroke-dashoffset="-389.26" transform="rotate(-90 200 142)"/>
+    <circle cx="200" cy="142" r="72" fill="none" stroke="#7EE787" stroke-width="24" stroke-dasharray="5.82 446.57" stroke-dashoffset="-407.56" transform="rotate(-90 200 142)"/>
+    <circle cx="200" cy="142" r="72" fill="none" stroke="#2EA043" stroke-width="24" stroke-dasharray="5.68 446.71" stroke-dashoffset="-416.38" transform="rotate(-90 200 142)"/>
+    <circle cx="200" cy="142" r="72" fill="none" stroke="#6E7681" stroke-width="24" stroke-dasharray="24.33 428.06" stroke-dashoffset="-425.06" transform="rotate(-90 200 142)"/>
+    <text x="200" y="144" class="big" text-anchor="middle">49%</text>
     <text x="200" y="164" class="small" text-anchor="middle">JavaScript</text>
   </g>
   <g>
-    <rect x="380" y="56" width="10" height="10" rx="2" fill="#F1E05A"/><text x="400" y="65" class="lang">JavaScript</text><rect x="570" y="57" width="150" height="6" rx="3" fill="#161b22"/><rect x="570" y="57" width="150.0" height="6" rx="3" fill="#F1E05A"/><text x="800" y="65" class="pct" text-anchor="end">50.3%</text>
-    <rect x="380" y="80" width="10" height="10" rx="2" fill="#3178C6"/><text x="400" y="89" class="lang">TypeScript</text><rect x="570" y="81" width="150" height="6" rx="3" fill="#161b22"/><rect x="570" y="81" width="58.6" height="6" rx="3" fill="#3178C6"/><text x="800" y="89" class="pct" text-anchor="end">19.7%</text>
-    <rect x="380" y="104" width="10" height="10" rx="2" fill="#3572A5"/><text x="400" y="113" class="lang">Python</text><rect x="570" y="105" width="150" height="6" rx="3" fill="#161b22"/><rect x="570" y="105" width="30.9" height="6" rx="3" fill="#3572A5"/><text x="800" y="113" class="pct" text-anchor="end">10.4%</text>
-    <rect x="380" y="128" width="10" height="10" rx="2" fill="#E34C26"/><text x="400" y="137" class="lang">HTML</text><rect x="570" y="129" width="150" height="6" rx="3" fill="#161b22"/><rect x="570" y="129" width="16.4" height="6" rx="3" fill="#E34C26"/><text x="800" y="137" class="pct" text-anchor="end">5.5%</text>
-    <rect x="380" y="152" width="10" height="10" rx="2" fill="#8250DF"/><text x="400" y="161" class="lang">CSS</text><rect x="570" y="153" width="150" height="6" rx="3" fill="#161b22"/><rect x="570" y="153" width="12.1" height="6" rx="3" fill="#8250DF"/><text x="800" y="161" class="pct" text-anchor="end">4.1%</text>
-    <rect x="380" y="176" width="10" height="10" rx="2" fill="#7EE787"/><text x="400" y="185" class="lang">Blade</text><rect x="570" y="177" width="150" height="6" rx="3" fill="#161b22"/><rect x="570" y="177" width="6.0" height="6" rx="3" fill="#7EE787"/><text x="800" y="185" class="pct" text-anchor="end">2.0%</text>
-    <rect x="380" y="200" width="10" height="10" rx="2" fill="#2EA043"/><text x="400" y="209" class="lang">Swift</text><rect x="570" y="201" width="150" height="6" rx="3" fill="#161b22"/><rect x="570" y="201" width="5.9" height="6" rx="3" fill="#2EA043"/><text x="800" y="209" class="pct" text-anchor="end">2.0%</text>
-    <rect x="380" y="224" width="10" height="10" rx="2" fill="#6E7681"/><text x="400" y="233" class="lang">Other (19)</text><rect x="570" y="225" width="150" height="6" rx="3" fill="#161b22"/><rect x="570" y="225" width="18.5" height="6" rx="3" fill="#6E7681"/><text x="800" y="233" class="pct" text-anchor="end">6.2%</text>
+    <rect x="380" y="56" width="10" height="10" rx="2" fill="#F1E05A"/><text x="400" y="65" class="lang">JavaScript</text><rect x="570" y="57" width="150" height="6" rx="3" fill="#161b22"/><rect x="570" y="57" width="150.0" height="6" rx="3" fill="#F1E05A"/><text x="800" y="65" class="pct" text-anchor="end">49.2%</text>
+    <rect x="380" y="80" width="10" height="10" rx="2" fill="#3178C6"/><text x="400" y="89" class="lang">TypeScript</text><rect x="570" y="81" width="150" height="6" rx="3" fill="#161b22"/><rect x="570" y="81" width="64.2" height="6" rx="3" fill="#3178C6"/><text x="800" y="89" class="pct" text-anchor="end">21.1%</text>
+    <rect x="380" y="104" width="10" height="10" rx="2" fill="#3572A5"/><text x="400" y="113" class="lang">Python</text><rect x="570" y="105" width="150" height="6" rx="3" fill="#161b22"/><rect x="570" y="105" width="31.6" height="6" rx="3" fill="#3572A5"/><text x="800" y="113" class="pct" text-anchor="end">10.4%</text>
+    <rect x="380" y="128" width="10" height="10" rx="2" fill="#E34C26"/><text x="400" y="137" class="lang">HTML</text><rect x="570" y="129" width="150" height="6" rx="3" fill="#161b22"/><rect x="570" y="129" width="16.3" height="6" rx="3" fill="#E34C26"/><text x="800" y="137" class="pct" text-anchor="end">5.4%</text>
+    <rect x="380" y="152" width="10" height="10" rx="2" fill="#8250DF"/><text x="400" y="161" class="lang">CSS</text><rect x="570" y="153" width="150" height="6" rx="3" fill="#161b22"/><rect x="570" y="153" width="12.3" height="6" rx="3" fill="#8250DF"/><text x="800" y="161" class="pct" text-anchor="end">4.0%</text>
+    <rect x="380" y="176" width="10" height="10" rx="2" fill="#7EE787"/><text x="400" y="185" class="lang">Blade</text><rect x="570" y="177" width="150" height="6" rx="3" fill="#161b22"/><rect x="570" y="177" width="5.9" height="6" rx="3" fill="#7EE787"/><text x="800" y="185" class="pct" text-anchor="end">1.9%</text>
+    <rect x="380" y="200" width="10" height="10" rx="2" fill="#2EA043"/><text x="400" y="209" class="lang">Swift</text><rect x="570" y="201" width="150" height="6" rx="3" fill="#161b22"/><rect x="570" y="201" width="5.8" height="6" rx="3" fill="#2EA043"/><text x="800" y="209" class="pct" text-anchor="end">1.9%</text>
+    <rect x="380" y="224" width="10" height="10" rx="2" fill="#6E7681"/><text x="400" y="233" class="lang">Other (19)</text><rect x="570" y="225" width="150" height="6" rx="3" fill="#161b22"/><rect x="570" y="225" width="18.4" height="6" rx="3" fill="#6E7681"/><text x="800" y="233" class="pct" text-anchor="end">6.0%</text>
   </g>
   <line x1="20" y1="250" x2="840" y2="250" stroke="#21262d"/>
-  <text x="20" y="274" class="foot"><tspan class="accent">38</tspan> repositories · <tspan class="accent">26</tspan> languages · <tspan class="accent">15,375 KB</tspan> of code</text>
-  <text x="840" y="274" class="foot" text-anchor="end">updated 2026-12-01</text>
+  <text x="20" y="274" class="foot"><tspan class="accent">38</tspan> repositories · <tspan class="accent">26</tspan> languages · <tspan class="accent">15,750 KB</tspan> of code</text>
+  <text x="840" y="274" class="foot" text-anchor="end">updated 2026-12-02</text>
 </svg>

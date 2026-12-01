@@ -1,18 +1,18 @@
 {
   "owner": "ayushcmd",
-  "generated": "2026-12-01",
+  "generated": "2026-12-02",
   "totals": {
-    "stars": 736,
+    "stars": 758,
     "repositories": 42,
-    "starred_repositories": 40
+    "starred_repositories": 41
   },
   "top_repository": {
     "name": "dollar-hegemony",
     "stars": 130
   },
   "change": {
-    "since": "2026-11-30",
-    "stars": 33
+    "since": "2026-12-01",
+    "stars": 22
   },
   "repositories": [
     {
@@ -21,7 +21,7 @@
     },
     {
       "name": "cloud_monitor",
-      "stars": 90
+      "stars": 92
     },
     {
       "name": "atmos-grid",
@@ -29,142 +29,134 @@
     },
     {
       "name": "go-green",
-      "stars": 57
+      "stars": 66
     },
     {
       "name": "octoverse-2026",
-      "stars": 51
+      "stars": 61
     },
     {
       "name": "open-workers",
-      "stars": 46
+      "stars": 45
     },
     {
       "name": "cargo-vision-ai",
-      "stars": 40
+      "stars": 39
+    },
+    {
+      "name": "AyushLM",
+      "stars": 34
     },
     {
       "name": "rob-links",
-      "stars": 25
+      "stars": 24
     },
     {
       "name": "commoditychain",
-      "stars": 24
+      "stars": 23
     },
     {
       "name": "fitoglobe",
-      "stars": 24
+      "stars": 23
     },
     {
       "name": "gh-insights",
-      "stars": 19
+      "stars": 18
     },
     {
       "name": "my-site-description",
-      "stars": 19
+      "stars": 18
     },
     {
       "name": "badge-quest",
-      "stars": 15
-    },
-    {
-      "name": "air-atlas",
       "stars": 14
     },
     {
+      "name": "air-atlas",
+      "stars": 13
+    },
+    {
       "name": "pdfkholo",
-      "stars": 12
+      "stars": 11
     },
     {
       "name": "api-repos-hub",
-      "stars": 6
+      "stars": 5
     },
     {
       "name": "ayushcmd",
-      "stars": 6
+      "stars": 5
     },
     {
       "name": "developer-portfolios",
-      "stars": 5
+      "stars": 4
     },
     {
       "name": "india-crime-analytics",
-      "stars": 5
+      "stars": 4
     },
     {
       "name": "waytodoomsday",
-      "stars": 5
+      "stars": 4
     },
     {
       "name": "ai-helper-prompt",
-      "stars": 4
+      "stars": 3
     },
     {
       "name": "ajourneytotommorow",
-      "stars": 4
+      "stars": 3
     },
     {
       "name": "aqi-powerbi-dashboard",
-      "stars": 4
+      "stars": 3
     },
     {
       "name": "arcade-world",
-      "stars": 4
+      "stars": 3
     },
     {
       "name": "banking-dashboard",
-      "stars": 4
+      "stars": 3
     },
     {
       "name": "bug-trace-agent",
-      "stars": 4
+      "stars": 3
     },
     {
       "name": "campus-around",
-      "stars": 4
+      "stars": 3
     },
     {
       "name": "chess-khelo",
-      "stars": 4
+      "stars": 3
     },
     {
       "name": "Cloud-DevOps",
-      "stars": 4
+      "stars": 3
     },
     {
       "name": "deluxe-ghazal",
-      "stars": 4
+      "stars": 3
     },
     {
       "name": "dino-loader",
-      "stars": 4
+      "stars": 3
     },
     {
       "name": "mac-vault-app",
-      "stars": 4
+      "stars": 3
     },
     {
       "name": "nettracker",
-      "stars": 4
+      "stars": 3
     },
     {
       "name": "OpenNotetaker",
-      "stars": 4
+      "stars": 3
     },
     {
       "name": "rizz-dice",
-      "stars": 4
-    },
-    {
-      "name": "fame-fighters",
-      "stars": 3
-    },
-    {
-      "name": "iitp-cet-mock",
-      "stars": 3
-    },
-    {
-      "name": "mac-vault-web",
       "stars": 3
     },
     {
@@ -172,12 +164,20 @@
       "stars": 2
     },
     {
-      "name": "system-design-notes",
+      "name": "fame-fighters",
       "stars": 2
     },
     {
-      "name": "AyushLM",
-      "stars": 0
+      "name": "iitp-cet-mock",
+      "stars": 2
+    },
+    {
+      "name": "mac-vault-web",
+      "stars": 2
+    },
+    {
+      "name": "system-design-notes",
+      "stars": 2
     },
     {
       "name": "pare",
@@ -268,6 +268,10 @@
     {
       "date": "2026-12-01",
       "stars": 736
+    },
+    {
+      "date": "2026-12-02",
+      "stars": 758
     }
   ]
 }

@@ -1,27 +1,27 @@
 {
   "owner": "ayushcmd",
-  "generated": "2026-12-02",
+  "generated": "2026-12-03",
   "totals": {
-    "stars": 758,
+    "stars": 792,
     "repositories": 42,
     "starred_repositories": 41
   },
   "top_repository": {
     "name": "dollar-hegemony",
-    "stars": 130
+    "stars": 131
   },
   "change": {
-    "since": "2026-12-01",
-    "stars": 22
+    "since": "2026-12-02",
+    "stars": 34
   },
   "repositories": [
     {
       "name": "dollar-hegemony",
-      "stars": 130
+      "stars": 131
     },
     {
       "name": "cloud_monitor",
-      "stars": 92
+      "stars": 93
     },
     {
       "name": "atmos-grid",
@@ -29,11 +29,15 @@
     },
     {
       "name": "go-green",
-      "stars": 66
+      "stars": 69
     },
     {
       "name": "octoverse-2026",
-      "stars": 61
+      "stars": 68
+    },
+    {
+      "name": "AyushLM",
+      "stars": 56
     },
     {
       "name": "open-workers",
@@ -42,10 +46,6 @@
     {
       "name": "cargo-vision-ai",
       "stars": 39
-    },
-    {
-      "name": "AyushLM",
-      "stars": 34
     },
     {
       "name": "rob-links",
@@ -272,6 +272,10 @@
     {
       "date": "2026-12-02",
       "stars": 758
+    },
+    {
+      "date": "2026-12-03",
+      "stars": 792
     }
   ]
 }

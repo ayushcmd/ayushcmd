@@ -1,12 +1,12 @@
 {
   "generated": "2026-12-04",
   "totals": {
-    "authored_lines": 434734,
-    "live_lines": 391223,
-    "authored_last_30_days": 247356,
-    "repositories": 45,
+    "authored_lines": 438097,
+    "live_lines": 393284,
+    "authored_last_30_days": 250719,
+    "repositories": 46,
     "public": 38,
-    "private": 7
+    "private": 8
   },
   "top_repositories": [
     {
@@ -36,8 +36,8 @@
     {
       "name": "private-project-1",
       "private": true,
-      "live_lines": 19488,
-      "authored_lines": 31420
+      "live_lines": 19623,
+      "authored_lines": 32016
     },
     {
       "name": "arcade-world",
@@ -49,11 +49,11 @@
   "languages": [
     {
       "name": "TypeScript",
-      "lines": 124331
+      "lines": 124343
     },
     {
       "name": "JavaScript",
-      "lines": 121687
+      "lines": 123338
     },
     {
       "name": "Python",
@@ -61,7 +61,7 @@
     },
     {
       "name": "CSS",
-      "lines": 30273
+      "lines": 30369
     },
     {
       "name": "Java",
@@ -69,7 +69,7 @@
     },
     {
       "name": "HTML",
-      "lines": 15816
+      "lines": 16002
     }
   ],
   "monthly_authored": [
@@ -119,7 +119,7 @@
     },
     {
       "month": "2026-12",
-      "lines": 25667
+      "lines": 29030
     }
   ]
 }

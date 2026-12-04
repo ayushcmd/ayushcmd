@@ -18,28 +18,28 @@
   <text x="430" y="21" class="title" text-anchor="middle">Languages · public repository bytes</text>
   <g>
     <circle cx="200" cy="142" r="72" fill="none" stroke="#161b22" stroke-width="24"/>
-    <circle cx="200" cy="142" r="72" fill="none" stroke="#F1E05A" stroke-width="24" stroke-dasharray="219.49 232.89" stroke-dashoffset="-0.00" transform="rotate(-90 200 142)"/>
-    <circle cx="200" cy="142" r="72" fill="none" stroke="#3178C6" stroke-width="24" stroke-dasharray="92.95 359.44" stroke-dashoffset="-222.49" transform="rotate(-90 200 142)"/>
-    <circle cx="200" cy="142" r="72" fill="none" stroke="#3572A5" stroke-width="24" stroke-dasharray="44.96 407.43" stroke-dashoffset="-318.44" transform="rotate(-90 200 142)"/>
-    <circle cx="200" cy="142" r="72" fill="none" stroke="#E34C26" stroke-width="24" stroke-dasharray="20.59 431.80" stroke-dashoffset="-366.40" transform="rotate(-90 200 142)"/>
-    <circle cx="200" cy="142" r="72" fill="none" stroke="#8250DF" stroke-width="24" stroke-dasharray="15.91 436.48" stroke-dashoffset="-389.98" transform="rotate(-90 200 142)"/>
-    <circle cx="200" cy="142" r="72" fill="none" stroke="#7EE787" stroke-width="24" stroke-dasharray="5.56 446.83" stroke-dashoffset="-408.89" transform="rotate(-90 200 142)"/>
-    <circle cx="200" cy="142" r="72" fill="none" stroke="#2EA043" stroke-width="24" stroke-dasharray="5.42 446.97" stroke-dashoffset="-417.45" transform="rotate(-90 200 142)"/>
-    <circle cx="200" cy="142" r="72" fill="none" stroke="#6E7681" stroke-width="24" stroke-dasharray="23.52 428.87" stroke-dashoffset="-425.87" transform="rotate(-90 200 142)"/>
+    <circle cx="200" cy="142" r="72" fill="none" stroke="#F1E05A" stroke-width="24" stroke-dasharray="220.52 231.86" stroke-dashoffset="-0.00" transform="rotate(-90 200 142)"/>
+    <circle cx="200" cy="142" r="72" fill="none" stroke="#3178C6" stroke-width="24" stroke-dasharray="92.15 360.24" stroke-dashoffset="-223.52" transform="rotate(-90 200 142)"/>
+    <circle cx="200" cy="142" r="72" fill="none" stroke="#3572A5" stroke-width="24" stroke-dasharray="44.56 407.83" stroke-dashoffset="-318.68" transform="rotate(-90 200 142)"/>
+    <circle cx="200" cy="142" r="72" fill="none" stroke="#E34C26" stroke-width="24" stroke-dasharray="20.63 431.76" stroke-dashoffset="-366.24" transform="rotate(-90 200 142)"/>
+    <circle cx="200" cy="142" r="72" fill="none" stroke="#8250DF" stroke-width="24" stroke-dasharray="16.06 436.33" stroke-dashoffset="-389.87" transform="rotate(-90 200 142)"/>
+    <circle cx="200" cy="142" r="72" fill="none" stroke="#7EE787" stroke-width="24" stroke-dasharray="5.49 446.90" stroke-dashoffset="-408.92" transform="rotate(-90 200 142)"/>
+    <circle cx="200" cy="142" r="72" fill="none" stroke="#2EA043" stroke-width="24" stroke-dasharray="5.35 447.04" stroke-dashoffset="-417.41" transform="rotate(-90 200 142)"/>
+    <circle cx="200" cy="142" r="72" fill="none" stroke="#6E7681" stroke-width="24" stroke-dasharray="23.63 428.76" stroke-dashoffset="-425.76" transform="rotate(-90 200 142)"/>
     <text x="200" y="144" class="big" text-anchor="middle">49%</text>
     <text x="200" y="164" class="small" text-anchor="middle">JavaScript</text>
   </g>
   <g>
-    <rect x="380" y="56" width="10" height="10" rx="2" fill="#F1E05A"/><text x="400" y="65" class="lang">JavaScript</text><rect x="570" y="57" width="150" height="6" rx="3" fill="#161b22"/><rect x="570" y="57" width="150.0" height="6" rx="3" fill="#F1E05A"/><text x="800" y="65" class="pct" text-anchor="end">49.2%</text>
-    <rect x="380" y="80" width="10" height="10" rx="2" fill="#3178C6"/><text x="400" y="89" class="lang">TypeScript</text><rect x="570" y="81" width="150" height="6" rx="3" fill="#161b22"/><rect x="570" y="81" width="64.7" height="6" rx="3" fill="#3178C6"/><text x="800" y="89" class="pct" text-anchor="end">21.2%</text>
-    <rect x="380" y="104" width="10" height="10" rx="2" fill="#3572A5"/><text x="400" y="113" class="lang">Python</text><rect x="570" y="105" width="150" height="6" rx="3" fill="#161b22"/><rect x="570" y="105" width="32.3" height="6" rx="3" fill="#3572A5"/><text x="800" y="113" class="pct" text-anchor="end">10.6%</text>
+    <rect x="380" y="56" width="10" height="10" rx="2" fill="#F1E05A"/><text x="400" y="65" class="lang">JavaScript</text><rect x="570" y="57" width="150" height="6" rx="3" fill="#161b22"/><rect x="570" y="57" width="150.0" height="6" rx="3" fill="#F1E05A"/><text x="800" y="65" class="pct" text-anchor="end">49.4%</text>
+    <rect x="380" y="80" width="10" height="10" rx="2" fill="#3178C6"/><text x="400" y="89" class="lang">TypeScript</text><rect x="570" y="81" width="150" height="6" rx="3" fill="#161b22"/><rect x="570" y="81" width="63.9" height="6" rx="3" fill="#3178C6"/><text x="800" y="89" class="pct" text-anchor="end">21.0%</text>
+    <rect x="380" y="104" width="10" height="10" rx="2" fill="#3572A5"/><text x="400" y="113" class="lang">Python</text><rect x="570" y="105" width="150" height="6" rx="3" fill="#161b22"/><rect x="570" y="105" width="31.9" height="6" rx="3" fill="#3572A5"/><text x="800" y="113" class="pct" text-anchor="end">10.5%</text>
     <rect x="380" y="128" width="10" height="10" rx="2" fill="#E34C26"/><text x="400" y="137" class="lang">HTML</text><rect x="570" y="129" width="150" height="6" rx="3" fill="#161b22"/><rect x="570" y="129" width="15.9" height="6" rx="3" fill="#E34C26"/><text x="800" y="137" class="pct" text-anchor="end">5.2%</text>
-    <rect x="380" y="152" width="10" height="10" rx="2" fill="#8250DF"/><text x="400" y="161" class="lang">CSS</text><rect x="570" y="153" width="150" height="6" rx="3" fill="#161b22"/><rect x="570" y="153" width="12.7" height="6" rx="3" fill="#8250DF"/><text x="800" y="161" class="pct" text-anchor="end">4.2%</text>
-    <rect x="380" y="176" width="10" height="10" rx="2" fill="#7EE787"/><text x="400" y="185" class="lang">Blade</text><rect x="570" y="177" width="150" height="6" rx="3" fill="#161b22"/><rect x="570" y="177" width="5.8" height="6" rx="3" fill="#7EE787"/><text x="800" y="185" class="pct" text-anchor="end">1.9%</text>
-    <rect x="380" y="200" width="10" height="10" rx="2" fill="#2EA043"/><text x="400" y="209" class="lang">Swift</text><rect x="570" y="201" width="150" height="6" rx="3" fill="#161b22"/><rect x="570" y="201" width="5.7" height="6" rx="3" fill="#2EA043"/><text x="800" y="209" class="pct" text-anchor="end">1.9%</text>
+    <rect x="380" y="152" width="10" height="10" rx="2" fill="#8250DF"/><text x="400" y="161" class="lang">CSS</text><rect x="570" y="153" width="150" height="6" rx="3" fill="#161b22"/><rect x="570" y="153" width="12.8" height="6" rx="3" fill="#8250DF"/><text x="800" y="161" class="pct" text-anchor="end">4.2%</text>
+    <rect x="380" y="176" width="10" height="10" rx="2" fill="#7EE787"/><text x="400" y="185" class="lang">Blade</text><rect x="570" y="177" width="150" height="6" rx="3" fill="#161b22"/><rect x="570" y="177" width="5.7" height="6" rx="3" fill="#7EE787"/><text x="800" y="185" class="pct" text-anchor="end">1.9%</text>
+    <rect x="380" y="200" width="10" height="10" rx="2" fill="#2EA043"/><text x="400" y="209" class="lang">Swift</text><rect x="570" y="201" width="150" height="6" rx="3" fill="#161b22"/><rect x="570" y="201" width="5.6" height="6" rx="3" fill="#2EA043"/><text x="800" y="209" class="pct" text-anchor="end">1.8%</text>
     <rect x="380" y="224" width="10" height="10" rx="2" fill="#6E7681"/><text x="400" y="233" class="lang">Other (19)</text><rect x="570" y="225" width="150" height="6" rx="3" fill="#161b22"/><rect x="570" y="225" width="17.9" height="6" rx="3" fill="#6E7681"/><text x="800" y="233" class="pct" text-anchor="end">5.9%</text>
   </g>
   <line x1="20" y1="250" x2="840" y2="250" stroke="#21262d"/>
-  <text x="20" y="274" class="foot"><tspan class="accent">38</tspan> repositories · <tspan class="accent">26</tspan> languages · <tspan class="accent">16,231 KB</tspan> of code</text>
+  <text x="20" y="274" class="foot"><tspan class="accent">38</tspan> repositories · <tspan class="accent">26</tspan> languages · <tspan class="accent">16,366 KB</tspan> of code</text>
   <text x="840" y="274" class="foot" text-anchor="end">updated 2026-12-04</text>
 </svg>

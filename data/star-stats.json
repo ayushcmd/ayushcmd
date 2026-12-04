@@ -2,22 +2,22 @@
   "owner": "ayushcmd",
   "generated": "2026-12-04",
   "totals": {
-    "stars": 804,
+    "stars": 835,
     "repositories": 42,
     "starred_repositories": 41
   },
   "top_repository": {
     "name": "dollar-hegemony",
-    "stars": 131
+    "stars": 134
   },
   "change": {
     "since": "2026-12-03",
-    "stars": 12
+    "stars": 43
   },
   "repositories": [
     {
       "name": "dollar-hegemony",
-      "stars": 131
+      "stars": 134
     },
     {
       "name": "cloud_monitor",
@@ -25,19 +25,19 @@
     },
     {
       "name": "go-green",
-      "stars": 73
+      "stars": 74
+    },
+    {
+      "name": "octoverse-2026",
+      "stars": 71
     },
     {
       "name": "atmos-grid",
       "stars": 70
     },
     {
-      "name": "octoverse-2026",
-      "stars": 70
-    },
-    {
       "name": "AyushLM",
-      "stars": 59
+      "stars": 61
     },
     {
       "name": "open-workers",
@@ -48,16 +48,20 @@
       "stars": 39
     },
     {
+      "name": "commoditychain",
+      "stars": 28
+    },
+    {
       "name": "rob-links",
       "stars": 24
     },
     {
-      "name": "commoditychain",
+      "name": "fitoglobe",
       "stars": 23
     },
     {
-      "name": "fitoglobe",
-      "stars": 23
+      "name": "badge-quest",
+      "stars": 21
     },
     {
       "name": "gh-insights",
@@ -68,8 +72,8 @@
       "stars": 18
     },
     {
-      "name": "badge-quest",
-      "stars": 14
+      "name": "india-crime-analytics",
+      "stars": 16
     },
     {
       "name": "air-atlas",
@@ -89,10 +93,6 @@
     },
     {
       "name": "developer-portfolios",
-      "stars": 4
-    },
-    {
-      "name": "india-crime-analytics",
       "stars": 4
     },
     {
@@ -279,7 +279,7 @@
     },
     {
       "date": "2026-12-04",
-      "stars": 804
+      "stars": 835
     }
   ]
 }

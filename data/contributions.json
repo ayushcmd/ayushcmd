@@ -1,13 +1,13 @@
 {
   "username": "ayushcmd",
-  "generated_at": "2026-12-04T01:19:30Z",
+  "generated_at": "2026-12-04T13:43:15Z",
   "range": {
     "start": "2025-11-30",
     "end": "2026-12-04"
   },
-  "total_contributions": 2516,
+  "total_contributions": 2655,
   "active_days": 211,
-  "avg_per_active_day": 11.9,
+  "avg_per_active_day": 12.6,
   "current_streak": {
     "length": 46,
     "start": "2026-10-20",
@@ -99,22 +99,22 @@
       "key": "2026-11",
       "label": "Nov",
       "year": "2026",
-      "total": 1335
+      "total": 1336
     },
     {
       "key": "2026-12",
       "label": "Dec",
       "year": "2026",
-      "total": 358
+      "total": 496
     }
   ],
   "github_stats": {
     "public_repos": 42,
-    "total_stars": 804,
-    "total_prs": 261,
-    "merged_prs": 255,
-    "commits_365d": 1233,
-    "code_reviews": 183,
+    "total_stars": 832,
+    "total_prs": 282,
+    "merged_prs": 277,
+    "commits_365d": 1285,
+    "code_reviews": 192,
     "total_issues": 109,
     "scope": "public activity",
     "counting_method": "GitHub Search API (trailing 365 days for commits; public repos and PRs)",
@@ -1559,7 +1559,7 @@
     },
     {
       "date": "2026-11-24",
-      "count": 89
+      "count": 90
     },
     {
       "date": "2026-11-25",
@@ -1599,7 +1599,7 @@
     },
     {
       "date": "2026-12-04",
-      "count": 12
+      "count": 150
     }
   ]
 }

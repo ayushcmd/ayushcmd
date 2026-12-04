@@ -1,8 +1,8 @@
 {
   "owner": "ayushcmd",
-  "generated": "2026-12-04",
+  "generated": "2026-12-05",
   "totals": {
-    "stars": 835,
+    "stars": 854,
     "repositories": 42,
     "starred_repositories": 41
   },
@@ -11,8 +11,8 @@
     "stars": 134
   },
   "change": {
-    "since": "2026-12-03",
-    "stars": 43
+    "since": "2026-12-04",
+    "stars": 19
   },
   "repositories": [
     {
@@ -49,7 +49,15 @@
     },
     {
       "name": "commoditychain",
-      "stars": 28
+      "stars": 34
+    },
+    {
+      "name": "badge-quest",
+      "stars": 26
+    },
+    {
+      "name": "india-crime-analytics",
+      "stars": 24
     },
     {
       "name": "rob-links",
@@ -60,20 +68,12 @@
       "stars": 23
     },
     {
-      "name": "badge-quest",
-      "stars": 21
-    },
-    {
       "name": "gh-insights",
       "stars": 18
     },
     {
       "name": "my-site-description",
       "stars": 18
-    },
-    {
-      "name": "india-crime-analytics",
-      "stars": 16
     },
     {
       "name": "air-atlas",
@@ -280,6 +280,10 @@
     {
       "date": "2026-12-04",
       "stars": 835
+    },
+    {
+      "date": "2026-12-05",
+      "stars": 854
     }
   ]
 }

@@ -1,8 +1,8 @@
 {
   "owner": "ayushcmd",
-  "generated": "2026-12-03",
+  "generated": "2026-12-04",
   "totals": {
-    "stars": 792,
+    "stars": 804,
     "repositories": 42,
     "starred_repositories": 41
   },
@@ -11,8 +11,8 @@
     "stars": 131
   },
   "change": {
-    "since": "2026-12-02",
-    "stars": 34
+    "since": "2026-12-03",
+    "stars": 12
   },
   "repositories": [
     {
@@ -21,23 +21,23 @@
     },
     {
       "name": "cloud_monitor",
-      "stars": 93
+      "stars": 96
+    },
+    {
+      "name": "go-green",
+      "stars": 73
     },
     {
       "name": "atmos-grid",
       "stars": 70
     },
     {
-      "name": "go-green",
-      "stars": 69
-    },
-    {
       "name": "octoverse-2026",
-      "stars": 68
+      "stars": 70
     },
     {
       "name": "AyushLM",
-      "stars": 56
+      "stars": 59
     },
     {
       "name": "open-workers",
@@ -276,6 +276,10 @@
     {
       "date": "2026-12-03",
       "stars": 792
+    },
+    {
+      "date": "2026-12-04",
+      "stars": 804
     }
   ]
 }

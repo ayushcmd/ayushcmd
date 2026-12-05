@@ -2,22 +2,22 @@
   "owner": "ayushcmd",
   "generated": "2026-12-05",
   "totals": {
-    "stars": 854,
+    "stars": 905,
     "repositories": 42,
     "starred_repositories": 41
   },
   "top_repository": {
     "name": "dollar-hegemony",
-    "stars": 134
+    "stars": 135
   },
   "change": {
     "since": "2026-12-04",
-    "stars": 19
+    "stars": 70
   },
   "repositories": [
     {
       "name": "dollar-hegemony",
-      "stars": 134
+      "stars": 135
     },
     {
       "name": "cloud_monitor",
@@ -40,24 +40,24 @@
       "stars": 61
     },
     {
+      "name": "commoditychain",
+      "stars": 51
+    },
+    {
       "name": "open-workers",
       "stars": 45
     },
     {
-      "name": "cargo-vision-ai",
-      "stars": 39
-    },
-    {
-      "name": "commoditychain",
-      "stars": 34
+      "name": "india-crime-analytics",
+      "stars": 43
     },
     {
       "name": "badge-quest",
-      "stars": 26
+      "stars": 40
     },
     {
-      "name": "india-crime-analytics",
-      "stars": 24
+      "name": "cargo-vision-ai",
+      "stars": 39
     },
     {
       "name": "rob-links",
@@ -283,7 +283,7 @@
     },
     {
       "date": "2026-12-05",
-      "stars": 854
+      "stars": 905
     }
   ]
 }

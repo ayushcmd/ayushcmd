@@ -2,7 +2,7 @@
   "owner": "ayushcmd",
   "generated": "2026-12-05",
   "totals": {
-    "stars": 905,
+    "stars": 942,
     "repositories": 42,
     "starred_repositories": 41
   },
@@ -12,7 +12,7 @@
   },
   "change": {
     "since": "2026-12-04",
-    "stars": 70
+    "stars": 107
   },
   "repositories": [
     {
@@ -41,6 +41,14 @@
     },
     {
       "name": "commoditychain",
+      "stars": 59
+    },
+    {
+      "name": "india-crime-analytics",
+      "stars": 55
+    },
+    {
+      "name": "badge-quest",
       "stars": 51
     },
     {
@@ -48,16 +56,12 @@
       "stars": 45
     },
     {
-      "name": "india-crime-analytics",
-      "stars": 43
-    },
-    {
-      "name": "badge-quest",
-      "stars": 40
-    },
-    {
       "name": "cargo-vision-ai",
       "stars": 39
+    },
+    {
+      "name": "gh-insights",
+      "stars": 24
     },
     {
       "name": "rob-links",
@@ -66,10 +70,6 @@
     {
       "name": "fitoglobe",
       "stars": 23
-    },
-    {
-      "name": "gh-insights",
-      "stars": 18
     },
     {
       "name": "my-site-description",
@@ -283,7 +283,7 @@
     },
     {
       "date": "2026-12-05",
-      "stars": 905
+      "stars": 942
     }
   ]
 }

@@ -14,8 +14,8 @@ What it measures
 Scope rules
 - Repositories you own, forks excluded.
 - Private repositories are included when a token with access is supplied
-  (LOC_STATS_TOKEN). Their names are masked ("private-project-N") in every output
-  so nothing sensitive is published.
+  (LOC_STATS_TOKEN). Names are masked by default ("private-project-N");
+  SHOW_PRIVATE_NAMES=true publishes original names in the SVG and JSON.
 - Generated, vendored and lock files are excluded (node_modules, dist, build,
   lockfiles, *.min.*, files over 1 MB, binary files, and single-file additions
   above 10,000 lines).
@@ -539,9 +539,17 @@ def render_repo_rows(repositories):
         y = 182 + index * 26
         width = max(repo["live_lines"] / peak * 120, 3)
         fill = "#3fb950" if index == 0 else "#2ea04366"
+        lock = ""
+        if repo.get("private"):
+            lock = (
+                f'<g fill="none" stroke="#8b949e" stroke-width="1.2">'
+                f'<title>Private repository</title><rect x="218" y="{y - 8}" width="8" height="7" rx="1"/>'
+                f'<path d="M220 {y - 8} v-3 a2 2 0 0 1 4 0 v3"/></g>'
+            )
         rows.append(
             f'<text x="20" y="{y}" class="rank">{index + 1:02d}</text>'
-            f'<text x="48" y="{y}" class="name">{esc(truncate(repo["name"], 22))}</text>'
+            f'<text x="48" y="{y}" class="name">{esc(truncate(repo["name"], 19 if repo.get("private") else 22))}</text>'
+            f'{lock}'
             f'<rect x="236" y="{y - 8}" width="120" height="6" rx="3" fill="#161b22"/>'
             f'<rect x="236" y="{y - 8}" width="{width:.1f}" height="6" rx="3" fill="{fill}"/>'
             f'<text x="412" y="{y}" class="num" text-anchor="end">{fmt(repo["live_lines"])}</text>'

@@ -236,6 +236,18 @@ class TestCodebaseAnalytics(unittest.TestCase):
         self.assertEqual(len(report["monthly_authored"]), 12)
         self.assertEqual(report["monthly_authored"][-1]["month"], "2026-11")
 
+    def test_report_shows_private_names_when_enabled(self):
+        report = make_loc_stats.build_report(
+            _sample_records(), today=date(2026, 11, 5), show_private_names=True
+        )
+        self.assertEqual(report["top_repositories"][0]["name"], "secret-big")
+        self.assertTrue(report["top_repositories"][0]["private"])
+        svg = make_loc_stats.render_svg(report)
+        ET.fromstring(svg)
+        self.assertIn("secret-big", svg)
+        self.assertIn("Private repository", svg)
+        self.assertNotIn("private-project-1", svg)
+
     def test_rendered_svg_is_valid_and_leaks_no_private_name(self):
         report = make_loc_stats.build_report(
             _sample_records(), today=date(2026, 11, 5), show_private_names=False

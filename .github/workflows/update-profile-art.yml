@@ -84,7 +84,8 @@ jobs:
           LOC_STATS_TOKEN: ${{ secrets.PROFILE_STATS_TOKEN }}
           INCLUDE_PRIVATE: "true"
           INCLUDE_FORKS: "false"
-          SHOW_PRIVATE_NAMES: "false"
+          # Publish repository names in the public profile SVG and JSON.
+          SHOW_PRIVATE_NAMES: "true"
         run: |
           python scripts/make_loc_stats.py
 

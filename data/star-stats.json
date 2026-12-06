@@ -2,7 +2,7 @@
   "owner": "ayushcmd",
   "generated": "2026-12-06",
   "totals": {
-    "stars": 949,
+    "stars": 952,
     "repositories": 42,
     "starred_repositories": 41
   },
@@ -12,7 +12,7 @@
   },
   "change": {
     "since": "2026-12-05",
-    "stars": 7
+    "stars": 10
   },
   "repositories": [
     {
@@ -36,11 +36,11 @@
       "stars": 69
     },
     {
-      "name": "AyushLM",
-      "stars": 61
+      "name": "commoditychain",
+      "stars": 62
     },
     {
-      "name": "commoditychain",
+      "name": "AyushLM",
       "stars": 61
     },
     {
@@ -61,7 +61,7 @@
     },
     {
       "name": "gh-insights",
-      "stars": 30
+      "stars": 32
     },
     {
       "name": "rob-links",
@@ -287,7 +287,7 @@
     },
     {
       "date": "2026-12-06",
-      "stars": 949
+      "stars": 952
     }
   ]
 }

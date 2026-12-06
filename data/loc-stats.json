@@ -1,9 +1,9 @@
 {
   "generated": "2026-12-06",
   "totals": {
-    "authored_lines": 438358,
-    "live_lines": 393388,
-    "authored_last_30_days": 183721,
+    "authored_lines": 438383,
+    "live_lines": 393408,
+    "authored_last_30_days": 183746,
     "repositories": 46,
     "public": 38,
     "private": 8
@@ -34,7 +34,7 @@
       "authored_lines": 26532
     },
     {
-      "name": "private-project-1",
+      "name": "portfolio",
       "private": true,
       "live_lines": 19623,
       "authored_lines": 32016
@@ -57,7 +57,7 @@
     },
     {
       "name": "Python",
-      "lines": 36326
+      "lines": 36346
     },
     {
       "name": "CSS",
@@ -119,7 +119,7 @@
     },
     {
       "month": "2026-12",
-      "lines": 29291
+      "lines": 29316
     }
   ]
 }

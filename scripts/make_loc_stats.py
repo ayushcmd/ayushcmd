@@ -539,11 +539,17 @@ def render_repo_rows(repositories):
         y = 182 + index * 26
         width = max(repo["live_lines"] / peak * 120, 3)
         fill = "#3fb950" if index == 0 else "#2ea04366"
+        lock = ""
+        if repo.get("private"):
+            lock = (
+                f'<g fill="none" stroke="#8b949e" stroke-width="1.2">'
+                f'<title>Private repository</title><rect x="218" y="{y - 8}" width="8" height="7" rx="1"/>'
+                f'<path d="M220 {y - 8} v-3 a2 2 0 0 1 4 0 v3"/></g>'
+            )
         rows.append(
             f'<text x="20" y="{y}" class="rank">{index + 1:02d}</text>'
             f'<text x="48" y="{y}" class="name">{esc(truncate(repo["name"], 19 if repo.get("private") else 22))}</text>'
-            + (f'<g fill="none" stroke="#8b949e" stroke-width="1.2"><title>Private repository</title><rect x="218" y="{y - 8}" width="8" height="7" rx="1"/><path d="M220 {y - 8} v-3 a2 2 0 0 1 4 0 v3"/></g>' if repo.get("private") else "") +
-            
+            f'{lock}'
             f'<rect x="236" y="{y - 8}" width="120" height="6" rx="3" fill="#161b22"/>'
             f'<rect x="236" y="{y - 8}" width="{width:.1f}" height="6" rx="3" fill="{fill}"/>'
             f'<text x="412" y="{y}" class="num" text-anchor="end">{fmt(repo["live_lines"])}</text>'

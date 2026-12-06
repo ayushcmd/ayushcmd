@@ -2,22 +2,22 @@
   "owner": "ayushcmd",
   "generated": "2026-12-06",
   "totals": {
-    "stars": 952,
-    "repositories": 42,
+    "stars": 964,
+    "repositories": 43,
     "starred_repositories": 41
   },
   "top_repository": {
     "name": "dollar-hegemony",
-    "stars": 135
+    "stars": 136
   },
   "change": {
     "since": "2026-12-05",
-    "stars": 10
+    "stars": 22
   },
   "repositories": [
     {
       "name": "dollar-hegemony",
-      "stars": 135
+      "stars": 136
     },
     {
       "name": "cloud_monitor",
@@ -37,7 +37,7 @@
     },
     {
       "name": "commoditychain",
-      "stars": 62
+      "stars": 63
     },
     {
       "name": "AyushLM",
@@ -45,7 +45,7 @@
     },
     {
       "name": "india-crime-analytics",
-      "stars": 57
+      "stars": 59
     },
     {
       "name": "badge-quest",
@@ -56,12 +56,12 @@
       "stars": 45
     },
     {
-      "name": "cargo-vision-ai",
-      "stars": 39
+      "name": "gh-insights",
+      "stars": 40
     },
     {
-      "name": "gh-insights",
-      "stars": 32
+      "name": "cargo-vision-ai",
+      "stars": 39
     },
     {
       "name": "rob-links",
@@ -180,6 +180,10 @@
       "stars": 2
     },
     {
+      "name": "lang-hunt",
+      "stars": 0
+    },
+    {
       "name": "pare",
       "stars": 0
     }
@@ -287,7 +291,7 @@
     },
     {
       "date": "2026-12-06",
-      "stars": 952
+      "stars": 964
     }
   ]
 }

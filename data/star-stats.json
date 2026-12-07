@@ -1,8 +1,8 @@
 {
   "owner": "ayushcmd",
-  "generated": "2026-12-07",
+  "generated": "2026-12-08",
   "totals": {
-    "stars": 1012,
+    "stars": 1031,
     "repositories": 43,
     "starred_repositories": 41
   },
@@ -11,8 +11,8 @@
     "stars": 136
   },
   "change": {
-    "since": "2026-12-06",
-    "stars": 31
+    "since": "2026-12-07",
+    "stars": 19
   },
   "repositories": [
     {
@@ -21,35 +21,35 @@
     },
     {
       "name": "cloud_monitor",
-      "stars": 96
+      "stars": 95
     },
     {
       "name": "go-green",
-      "stars": 74
-    },
-    {
-      "name": "octoverse-2026",
-      "stars": 70
+      "stars": 73
     },
     {
       "name": "atmos-grid",
       "stars": 69
     },
     {
+      "name": "octoverse-2026",
+      "stars": 69
+    },
+    {
       "name": "commoditychain",
-      "stars": 65
-    },
-    {
-      "name": "AyushLM",
-      "stars": 61
-    },
-    {
-      "name": "india-crime-analytics",
-      "stars": 59
+      "stars": 66
     },
     {
       "name": "gh-insights",
-      "stars": 56
+      "stars": 63
+    },
+    {
+      "name": "india-crime-analytics",
+      "stars": 62
+    },
+    {
+      "name": "AyushLM",
+      "stars": 60
     },
     {
       "name": "badge-quest",
@@ -60,20 +60,20 @@
       "stars": 45
     },
     {
+      "name": "nettracker",
+      "stars": 41
+    },
+    {
       "name": "cargo-vision-ai",
       "stars": 39
     },
     {
-      "name": "nettracker",
-      "stars": 34
+      "name": "fitoglobe",
+      "stars": 28
     },
     {
       "name": "rob-links",
       "stars": 24
-    },
-    {
-      "name": "fitoglobe",
-      "stars": 23
     },
     {
       "name": "my-site-description",
@@ -296,6 +296,10 @@
     {
       "date": "2026-12-07",
       "stars": 1012
+    },
+    {
+      "date": "2026-12-08",
+      "stars": 1031
     }
   ]
 }

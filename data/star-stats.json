@@ -1,8 +1,8 @@
 {
   "owner": "ayushcmd",
-  "generated": "2026-12-06",
+  "generated": "2026-12-07",
   "totals": {
-    "stars": 981,
+    "stars": 994,
     "repositories": 43,
     "starred_repositories": 41
   },
@@ -11,8 +11,8 @@
     "stars": 136
   },
   "change": {
-    "since": "2026-12-05",
-    "stars": 39
+    "since": "2026-12-06",
+    "stars": 13
   },
   "repositories": [
     {
@@ -48,12 +48,12 @@
       "stars": 59
     },
     {
-      "name": "badge-quest",
-      "stars": 50
+      "name": "gh-insights",
+      "stars": 54
     },
     {
-      "name": "gh-insights",
-      "stars": 49
+      "name": "badge-quest",
+      "stars": 50
     },
     {
       "name": "open-workers",
@@ -76,16 +76,16 @@
       "stars": 18
     },
     {
+      "name": "nettracker",
+      "stars": 18
+    },
+    {
       "name": "air-atlas",
       "stars": 13
     },
     {
       "name": "pdfkholo",
       "stars": 11
-    },
-    {
-      "name": "nettracker",
-      "stars": 10
     },
     {
       "name": "api-repos-hub",
@@ -292,6 +292,10 @@
     {
       "date": "2026-12-06",
       "stars": 981
+    },
+    {
+      "date": "2026-12-07",
+      "stars": 994
     }
   ]
 }

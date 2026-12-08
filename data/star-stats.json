@@ -1,8 +1,8 @@
 {
   "owner": "ayushcmd",
-  "generated": "2026-12-08",
+  "generated": "2026-12-09",
   "totals": {
-    "stars": 1059,
+    "stars": 1076,
     "repositories": 43,
     "starred_repositories": 41
   },
@@ -11,8 +11,8 @@
     "stars": 136
   },
   "change": {
-    "since": "2026-12-07",
-    "stars": 47
+    "since": "2026-12-08",
+    "stars": 17
   },
   "repositories": [
     {
@@ -28,11 +28,11 @@
       "stars": 73
     },
     {
-      "name": "atmos-grid",
-      "stars": 69
+      "name": "commoditychain",
+      "stars": 70
     },
     {
-      "name": "commoditychain",
+      "name": "atmos-grid",
       "stars": 69
     },
     {
@@ -42,6 +42,10 @@
     {
       "name": "gh-insights",
       "stars": 68
+    },
+    {
+      "name": "fitoglobe",
+      "stars": 63
     },
     {
       "name": "india-crime-analytics",
@@ -54,10 +58,6 @@
     {
       "name": "badge-quest",
       "stars": 49
-    },
-    {
-      "name": "fitoglobe",
-      "stars": 47
     },
     {
       "name": "open-workers",
@@ -300,6 +300,10 @@
     {
       "date": "2026-12-08",
       "stars": 1059
+    },
+    {
+      "date": "2026-12-09",
+      "stars": 1076
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "owner": "Readmify",
-  "generated": "2026-12-10",
+  "generated": "2026-12-11",
   "totals": {
     "stars": 83,
     "repositories": 12,
@@ -11,7 +11,7 @@
     "stars": 15
   },
   "change": {
-    "since": "2026-12-09",
+    "since": "2026-12-10",
     "stars": 0
   },
   "repositories": [
@@ -65,10 +65,6 @@
     }
   ],
   "history": [
-    {
-      "date": "2026-11-11",
-      "stars": 0
-    },
     {
       "date": "2026-11-12",
       "stars": 49
@@ -183,6 +179,10 @@
     },
     {
       "date": "2026-12-10",
+      "stars": 83
+    },
+    {
+      "date": "2026-12-11",
       "stars": 83
     }
   ]

@@ -1,35 +1,43 @@
 {
   "owner": "ayushcmd",
-  "generated": "2026-12-09",
+  "generated": "2026-12-10",
   "totals": {
-    "stars": 1082,
+    "stars": 1101,
     "repositories": 43,
     "starred_repositories": 41
   },
   "top_repository": {
     "name": "dollar-hegemony",
-    "stars": 138
+    "stars": 141
   },
   "change": {
-    "since": "2026-12-08",
-    "stars": 23
+    "since": "2026-12-09",
+    "stars": 19
   },
   "repositories": [
     {
       "name": "dollar-hegemony",
-      "stars": 138
+      "stars": 141
     },
     {
       "name": "cloud_monitor",
       "stars": 95
     },
     {
+      "name": "commoditychain",
+      "stars": 74
+    },
+    {
       "name": "go-green",
       "stars": 73
     },
     {
-      "name": "commoditychain",
+      "name": "gh-insights",
       "stars": 71
+    },
+    {
+      "name": "fitoglobe",
+      "stars": 70
     },
     {
       "name": "atmos-grid",
@@ -40,16 +48,8 @@
       "stars": 69
     },
     {
-      "name": "gh-insights",
-      "stars": 68
-    },
-    {
-      "name": "fitoglobe",
-      "stars": 65
-    },
-    {
       "name": "india-crime-analytics",
-      "stars": 63
+      "stars": 68
     },
     {
       "name": "AyushLM",
@@ -304,6 +304,10 @@
     {
       "date": "2026-12-09",
       "stars": 1082
+    },
+    {
+      "date": "2026-12-10",
+      "stars": 1101
     }
   ]
 }

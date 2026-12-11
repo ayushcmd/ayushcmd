@@ -2,8 +2,8 @@
   "owner": "ayushcmd",
   "generated": "2026-12-11",
   "totals": {
-    "stars": 1102,
-    "repositories": 43,
+    "stars": 1115,
+    "repositories": 44,
     "starred_repositories": 41
   },
   "top_repository": {
@@ -12,7 +12,7 @@
   },
   "change": {
     "since": "2026-12-10",
-    "stars": 1
+    "stars": 14
   },
   "repositories": [
     {
@@ -21,14 +21,18 @@
     },
     {
       "name": "cloud_monitor",
-      "stars": 93
+      "stars": 92
     },
     {
       "name": "commoditychain",
-      "stars": 76
+      "stars": 79
     },
     {
       "name": "gh-insights",
+      "stars": 74
+    },
+    {
+      "name": "fitoglobe",
       "stars": 72
     },
     {
@@ -36,15 +40,11 @@
       "stars": 72
     },
     {
-      "name": "fitoglobe",
-      "stars": 71
+      "name": "india-crime-analytics",
+      "stars": 70
     },
     {
       "name": "atmos-grid",
-      "stars": 69
-    },
-    {
-      "name": "india-crime-analytics",
       "stars": 69
     },
     {
@@ -61,7 +61,7 @@
     },
     {
       "name": "open-workers",
-      "stars": 46
+      "stars": 45
     },
     {
       "name": "nettracker",
@@ -76,12 +76,12 @@
       "stars": 24
     },
     {
-      "name": "my-site-description",
-      "stars": 18
+      "name": "air-atlas",
+      "stars": 21
     },
     {
-      "name": "air-atlas",
-      "stars": 13
+      "name": "my-site-description",
+      "stars": 18
     },
     {
       "name": "pdfkholo",
@@ -181,6 +181,10 @@
     },
     {
       "name": "lang-hunt",
+      "stars": 0
+    },
+    {
+      "name": "modave-ecommerce",
       "stars": 0
     },
     {
@@ -307,7 +311,7 @@
     },
     {
       "date": "2026-12-11",
-      "stars": 1102
+      "stars": 1115
     }
   ]
 }

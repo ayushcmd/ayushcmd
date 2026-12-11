@@ -1,11 +1,11 @@
 {
   "generated": "2026-12-11",
   "totals": {
-    "authored_lines": 439470,
-    "live_lines": 394206,
-    "authored_last_30_days": 160607,
-    "repositories": 47,
-    "public": 39,
+    "authored_lines": 440451,
+    "live_lines": 395152,
+    "authored_last_30_days": 161588,
+    "repositories": 48,
+    "public": 40,
     "private": 8
   },
   "top_repositories": [
@@ -49,11 +49,11 @@
   "languages": [
     {
       "name": "TypeScript",
-      "lines": 124343
+      "lines": 124895
     },
     {
       "name": "JavaScript",
-      "lines": 123727
+      "lines": 124060
     },
     {
       "name": "Python",
@@ -61,7 +61,7 @@
     },
     {
       "name": "CSS",
-      "lines": 30710
+      "lines": 30771
     },
     {
       "name": "Java",
@@ -119,7 +119,7 @@
     },
     {
       "month": "2026-12",
-      "lines": 30403
+      "lines": 31384
     }
   ]
 }

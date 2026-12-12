@@ -1,23 +1,23 @@
 {
   "owner": "ayushcmd",
-  "generated": "2026-12-11",
+  "generated": "2026-12-12",
   "totals": {
-    "stars": 1115,
-    "repositories": 44,
+    "stars": 1140,
+    "repositories": 45,
     "starred_repositories": 41
   },
   "top_repository": {
     "name": "dollar-hegemony",
-    "stars": 142
+    "stars": 141
   },
   "change": {
-    "since": "2026-12-10",
-    "stars": 14
+    "since": "2026-12-11",
+    "stars": 25
   },
   "repositories": [
     {
       "name": "dollar-hegemony",
-      "stars": 142
+      "stars": 141
     },
     {
       "name": "cloud_monitor",
@@ -41,7 +41,7 @@
     },
     {
       "name": "india-crime-analytics",
-      "stars": 70
+      "stars": 71
     },
     {
       "name": "atmos-grid",
@@ -60,6 +60,10 @@
       "stars": 49
     },
     {
+      "name": "air-atlas",
+      "stars": 46
+    },
+    {
       "name": "open-workers",
       "stars": 45
     },
@@ -74,10 +78,6 @@
     {
       "name": "rob-links",
       "stars": 24
-    },
-    {
-      "name": "air-atlas",
-      "stars": 21
     },
     {
       "name": "my-site-description",
@@ -190,13 +190,13 @@
     {
       "name": "pare",
       "stars": 0
+    },
+    {
+      "name": "Rishi85210",
+      "stars": 0
     }
   ],
   "history": [
-    {
-      "date": "2026-11-12",
-      "stars": 212
-    },
     {
       "date": "2026-11-13",
       "stars": 275
@@ -312,6 +312,10 @@
     {
       "date": "2026-12-11",
       "stars": 1115
+    },
+    {
+      "date": "2026-12-12",
+      "stars": 1140
     }
   ]
 }

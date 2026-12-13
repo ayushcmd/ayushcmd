@@ -1,13 +1,13 @@
 {
   "username": "ayushcmd",
-  "generated_at": "2026-12-12T08:20:34Z",
+  "generated_at": "2026-12-13T01:24:28Z",
   "range": {
-    "start": "2025-12-07",
-    "end": "2026-12-12"
+    "start": "2025-12-14",
+    "end": "2026-12-13"
   },
-  "total_contributions": 3258,
-  "active_days": 216,
-  "avg_per_active_day": 15.1,
+  "total_contributions": 3254,
+  "active_days": 213,
+  "avg_per_active_day": 15.3,
   "current_streak": {
     "length": 54,
     "start": "2026-10-20",
@@ -27,7 +27,7 @@
       "key": "2025-12",
       "label": "Dec",
       "year": "2025",
-      "total": 20
+      "total": 15
     },
     {
       "key": "2026-01",
@@ -99,15 +99,15 @@
       "key": "2026-12",
       "label": "Dec",
       "year": "2026",
-      "total": 1106
+      "total": 1107
     }
   ],
   "github_stats": {
     "public_repos": 45,
-    "total_stars": 1140,
+    "total_stars": 1155,
     "total_prs": 296,
     "merged_prs": 290,
-    "commits_365d": 1359,
+    "commits_365d": 1360,
     "code_reviews": 195,
     "total_issues": 109,
     "scope": "public activity",
@@ -115,34 +115,6 @@
     "accepted_discussion_answers": 8
   },
   "days": [
-    {
-      "date": "2025-12-07",
-      "count": 0
-    },
-    {
-      "date": "2025-12-08",
-      "count": 1
-    },
-    {
-      "date": "2025-12-09",
-      "count": 0
-    },
-    {
-      "date": "2025-12-10",
-      "count": 1
-    },
-    {
-      "date": "2025-12-11",
-      "count": 0
-    },
-    {
-      "date": "2025-12-12",
-      "count": 3
-    },
-    {
-      "date": "2025-12-13",
-      "count": 0
-    },
     {
       "date": "2025-12-14",
       "count": 3
@@ -1597,7 +1569,11 @@
     },
     {
       "date": "2026-12-12",
-      "count": 23
+      "count": 24
+    },
+    {
+      "date": "2026-12-13",
+      "count": 0
     }
   ]
 }

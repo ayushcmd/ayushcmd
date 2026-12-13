@@ -1,23 +1,23 @@
 {
   "owner": "ayushcmd",
-  "generated": "2026-12-12",
+  "generated": "2026-12-13",
   "totals": {
-    "stars": 1140,
+    "stars": 1155,
     "repositories": 45,
     "starred_repositories": 41
   },
   "top_repository": {
     "name": "dollar-hegemony",
-    "stars": 141
+    "stars": 142
   },
   "change": {
-    "since": "2026-12-11",
-    "stars": 25
+    "since": "2026-12-12",
+    "stars": 15
   },
   "repositories": [
     {
       "name": "dollar-hegemony",
-      "stars": 141
+      "stars": 142
     },
     {
       "name": "cloud_monitor",
@@ -25,10 +25,14 @@
     },
     {
       "name": "commoditychain",
-      "stars": 79
+      "stars": 82
     },
     {
       "name": "gh-insights",
+      "stars": 77
+    },
+    {
+      "name": "india-crime-analytics",
       "stars": 74
     },
     {
@@ -38,10 +42,6 @@
     {
       "name": "go-green",
       "stars": 72
-    },
-    {
-      "name": "india-crime-analytics",
-      "stars": 71
     },
     {
       "name": "atmos-grid",
@@ -56,12 +56,12 @@
       "stars": 59
     },
     {
-      "name": "badge-quest",
-      "stars": 49
+      "name": "air-atlas",
+      "stars": 51
     },
     {
-      "name": "air-atlas",
-      "stars": 46
+      "name": "badge-quest",
+      "stars": 49
     },
     {
       "name": "open-workers",
@@ -198,10 +198,6 @@
   ],
   "history": [
     {
-      "date": "2026-11-13",
-      "stars": 275
-    },
-    {
       "date": "2026-11-14",
       "stars": 319
     },
@@ -316,6 +312,10 @@
     {
       "date": "2026-12-12",
       "stars": 1140
+    },
+    {
+      "date": "2026-12-13",
+      "stars": 1155
     }
   ]
 }

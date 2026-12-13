@@ -18,10 +18,10 @@
   <text x="430" y="21" class="title" text-anchor="middle">Languages · public repository bytes</text>
   <g>
     <circle cx="200" cy="142" r="72" fill="none" stroke="#161b22" stroke-width="24"/>
-    <circle cx="200" cy="142" r="72" fill="none" stroke="#F1E05A" stroke-width="24" stroke-dasharray="219.48 232.91" stroke-dashoffset="-0.00" transform="rotate(-90 200 142)"/>
-    <circle cx="200" cy="142" r="72" fill="none" stroke="#3178C6" stroke-width="24" stroke-dasharray="93.45 358.94" stroke-dashoffset="-222.48" transform="rotate(-90 200 142)"/>
+    <circle cx="200" cy="142" r="72" fill="none" stroke="#F1E05A" stroke-width="24" stroke-dasharray="219.47 232.92" stroke-dashoffset="-0.00" transform="rotate(-90 200 142)"/>
+    <circle cx="200" cy="142" r="72" fill="none" stroke="#3178C6" stroke-width="24" stroke-dasharray="93.46 358.93" stroke-dashoffset="-222.47" transform="rotate(-90 200 142)"/>
     <circle cx="200" cy="142" r="72" fill="none" stroke="#3572A5" stroke-width="24" stroke-dasharray="44.21 408.18" stroke-dashoffset="-318.93" transform="rotate(-90 200 142)"/>
-    <circle cx="200" cy="142" r="72" fill="none" stroke="#E34C26" stroke-width="24" stroke-dasharray="20.76 431.63" stroke-dashoffset="-366.13" transform="rotate(-90 200 142)"/>
+    <circle cx="200" cy="142" r="72" fill="none" stroke="#E34C26" stroke-width="24" stroke-dasharray="20.76 431.63" stroke-dashoffset="-366.14" transform="rotate(-90 200 142)"/>
     <circle cx="200" cy="142" r="72" fill="none" stroke="#8250DF" stroke-width="24" stroke-dasharray="16.38 436.01" stroke-dashoffset="-389.89" transform="rotate(-90 200 142)"/>
     <circle cx="200" cy="142" r="72" fill="none" stroke="#7EE787" stroke-width="24" stroke-dasharray="5.42 446.97" stroke-dashoffset="-409.27" transform="rotate(-90 200 142)"/>
     <circle cx="200" cy="142" r="72" fill="none" stroke="#2EA043" stroke-width="24" stroke-dasharray="5.29 447.10" stroke-dashoffset="-417.69" transform="rotate(-90 200 142)"/>
@@ -40,6 +40,6 @@
     <rect x="380" y="224" width="10" height="10" rx="2" fill="#6E7681"/><text x="400" y="233" class="lang">Other (19)</text><rect x="570" y="225" width="150" height="6" rx="3" fill="#161b22"/><rect x="570" y="225" width="17.8" height="6" rx="3" fill="#6E7681"/><text x="800" y="233" class="pct" text-anchor="end">5.8%</text>
   </g>
   <line x1="20" y1="250" x2="840" y2="250" stroke="#21262d"/>
-  <text x="20" y="274" class="foot"><tspan class="accent">40</tspan> repositories · <tspan class="accent">26</tspan> languages · <tspan class="accent">16,497 KB</tspan> of code</text>
+  <text x="20" y="274" class="foot"><tspan class="accent">40</tspan> repositories · <tspan class="accent">26</tspan> languages · <tspan class="accent">16,498 KB</tspan> of code</text>
   <text x="840" y="274" class="foot" text-anchor="end">updated 2026-12-13</text>
 </svg>

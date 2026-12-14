@@ -1,27 +1,27 @@
 {
   "owner": "ayushcmd",
-  "generated": "2026-12-13",
+  "generated": "2026-12-14",
   "totals": {
-    "stars": 1161,
+    "stars": 1159,
     "repositories": 45,
     "starred_repositories": 41
   },
   "top_repository": {
     "name": "dollar-hegemony",
-    "stars": 145
+    "stars": 147
   },
   "change": {
-    "since": "2026-12-12",
-    "stars": 21
+    "since": "2026-12-13",
+    "stars": -2
   },
   "repositories": [
     {
       "name": "dollar-hegemony",
-      "stars": 145
+      "stars": 147
     },
     {
       "name": "cloud_monitor",
-      "stars": 92
+      "stars": 91
     },
     {
       "name": "commoditychain",
@@ -32,10 +32,6 @@
       "stars": 79
     },
     {
-      "name": "india-crime-analytics",
-      "stars": 73
-    },
-    {
       "name": "fitoglobe",
       "stars": 72
     },
@@ -44,8 +40,12 @@
       "stars": 72
     },
     {
+      "name": "india-crime-analytics",
+      "stars": 72
+    },
+    {
       "name": "atmos-grid",
-      "stars": 69
+      "stars": 68
     },
     {
       "name": "octoverse-2026",
@@ -61,7 +61,7 @@
     },
     {
       "name": "badge-quest",
-      "stars": 49
+      "stars": 48
     },
     {
       "name": "open-workers",
@@ -198,10 +198,6 @@
   ],
   "history": [
     {
-      "date": "2026-11-14",
-      "stars": 319
-    },
-    {
       "date": "2026-11-15",
       "stars": 357
     },
@@ -316,6 +312,10 @@
     {
       "date": "2026-12-13",
       "stars": 1161
+    },
+    {
+      "date": "2026-12-14",
+      "stars": 1159
     }
   ]
 }

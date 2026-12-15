@@ -1,8 +1,8 @@
 {
   "owner": "ayushcmd",
-  "generated": "2026-12-14",
+  "generated": "2026-12-15",
   "totals": {
-    "stars": 1159,
+    "stars": 1175,
     "repositories": 45,
     "starred_repositories": 41
   },
@@ -11,8 +11,8 @@
     "stars": 147
   },
   "change": {
-    "since": "2026-12-13",
-    "stars": -2
+    "since": "2026-12-14",
+    "stars": 16
   },
   "repositories": [
     {
@@ -24,24 +24,24 @@
       "stars": 91
     },
     {
-      "name": "commoditychain",
-      "stars": 82
-    },
-    {
       "name": "gh-insights",
-      "stars": 79
+      "stars": 87
     },
     {
-      "name": "fitoglobe",
-      "stars": 72
+      "name": "commoditychain",
+      "stars": 84
+    },
+    {
+      "name": "india-crime-analytics",
+      "stars": 73
     },
     {
       "name": "go-green",
       "stars": 72
     },
     {
-      "name": "india-crime-analytics",
-      "stars": 72
+      "name": "fitoglobe",
+      "stars": 71
     },
     {
       "name": "atmos-grid",
@@ -49,15 +49,15 @@
     },
     {
       "name": "octoverse-2026",
-      "stars": 68
+      "stars": 67
+    },
+    {
+      "name": "air-atlas",
+      "stars": 60
     },
     {
       "name": "AyushLM",
       "stars": 59
-    },
-    {
-      "name": "air-atlas",
-      "stars": 53
     },
     {
       "name": "badge-quest",
@@ -198,10 +198,6 @@
   ],
   "history": [
     {
-      "date": "2026-11-15",
-      "stars": 357
-    },
-    {
       "date": "2026-11-16",
       "stars": 494
     },
@@ -316,6 +312,10 @@
     {
       "date": "2026-12-14",
       "stars": 1159
+    },
+    {
+      "date": "2026-12-15",
+      "stars": 1175
     }
   ]
 }

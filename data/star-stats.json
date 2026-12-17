@@ -1,6 +1,6 @@
 {
   "owner": "ayushcmd",
-  "generated": "2026-12-17",
+  "generated": "2026-12-18",
   "totals": {
     "stars": 1193,
     "repositories": 45,
@@ -11,8 +11,8 @@
     "stars": 148
   },
   "change": {
-    "since": "2026-12-16",
-    "stars": 5
+    "since": "2026-12-17",
+    "stars": 0
   },
   "repositories": [
     {
@@ -33,7 +33,7 @@
     },
     {
       "name": "india-crime-analytics",
-      "stars": 76
+      "stars": 75
     },
     {
       "name": "go-green",
@@ -45,7 +45,7 @@
     },
     {
       "name": "air-atlas",
-      "stars": 69
+      "stars": 70
     },
     {
       "name": "atmos-grid",
@@ -198,10 +198,6 @@
   ],
   "history": [
     {
-      "date": "2026-11-18",
-      "stars": 563
-    },
-    {
       "date": "2026-11-19",
       "stars": 599
     },
@@ -315,6 +311,10 @@
     },
     {
       "date": "2026-12-17",
+      "stars": 1193
+    },
+    {
+      "date": "2026-12-18",
       "stars": 1193
     }
   ]

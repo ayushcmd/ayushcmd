@@ -2,7 +2,7 @@
   "owner": "ayushcmd",
   "generated": "2026-12-17",
   "totals": {
-    "stars": 1190,
+    "stars": 1193,
     "repositories": 45,
     "starred_repositories": 41
   },
@@ -12,7 +12,7 @@
   },
   "change": {
     "since": "2026-12-16",
-    "stars": 2
+    "stars": 5
   },
   "repositories": [
     {
@@ -25,7 +25,7 @@
     },
     {
       "name": "gh-insights",
-      "stars": 89
+      "stars": 91
     },
     {
       "name": "commoditychain",
@@ -45,7 +45,7 @@
     },
     {
       "name": "air-atlas",
-      "stars": 68
+      "stars": 69
     },
     {
       "name": "atmos-grid",
@@ -315,7 +315,7 @@
     },
     {
       "date": "2026-12-17",
-      "stars": 1190
+      "stars": 1193
     }
   ]
 }

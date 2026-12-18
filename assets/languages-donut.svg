@@ -18,14 +18,14 @@
   <text x="430" y="21" class="title" text-anchor="middle">Languages · public repository bytes</text>
   <g>
     <circle cx="200" cy="142" r="72" fill="none" stroke="#161b22" stroke-width="24"/>
-    <circle cx="200" cy="142" r="72" fill="none" stroke="#F1E05A" stroke-width="24" stroke-dasharray="219.47 232.92" stroke-dashoffset="-0.00" transform="rotate(-90 200 142)"/>
-    <circle cx="200" cy="142" r="72" fill="none" stroke="#3178C6" stroke-width="24" stroke-dasharray="93.46 358.93" stroke-dashoffset="-222.47" transform="rotate(-90 200 142)"/>
-    <circle cx="200" cy="142" r="72" fill="none" stroke="#3572A5" stroke-width="24" stroke-dasharray="44.21 408.18" stroke-dashoffset="-318.93" transform="rotate(-90 200 142)"/>
-    <circle cx="200" cy="142" r="72" fill="none" stroke="#E34C26" stroke-width="24" stroke-dasharray="20.76 431.63" stroke-dashoffset="-366.14" transform="rotate(-90 200 142)"/>
-    <circle cx="200" cy="142" r="72" fill="none" stroke="#8250DF" stroke-width="24" stroke-dasharray="16.38 436.01" stroke-dashoffset="-389.89" transform="rotate(-90 200 142)"/>
-    <circle cx="200" cy="142" r="72" fill="none" stroke="#7EE787" stroke-width="24" stroke-dasharray="5.42 446.97" stroke-dashoffset="-409.27" transform="rotate(-90 200 142)"/>
-    <circle cx="200" cy="142" r="72" fill="none" stroke="#2EA043" stroke-width="24" stroke-dasharray="5.29 447.10" stroke-dashoffset="-417.69" transform="rotate(-90 200 142)"/>
-    <circle cx="200" cy="142" r="72" fill="none" stroke="#6E7681" stroke-width="24" stroke-dasharray="23.41 428.98" stroke-dashoffset="-425.98" transform="rotate(-90 200 142)"/>
+    <circle cx="200" cy="142" r="72" fill="none" stroke="#F1E05A" stroke-width="24" stroke-dasharray="219.46 232.93" stroke-dashoffset="-0.00" transform="rotate(-90 200 142)"/>
+    <circle cx="200" cy="142" r="72" fill="none" stroke="#3178C6" stroke-width="24" stroke-dasharray="93.46 358.93" stroke-dashoffset="-222.46" transform="rotate(-90 200 142)"/>
+    <circle cx="200" cy="142" r="72" fill="none" stroke="#3572A5" stroke-width="24" stroke-dasharray="44.20 408.18" stroke-dashoffset="-318.92" transform="rotate(-90 200 142)"/>
+    <circle cx="200" cy="142" r="72" fill="none" stroke="#E34C26" stroke-width="24" stroke-dasharray="20.76 431.63" stroke-dashoffset="-366.12" transform="rotate(-90 200 142)"/>
+    <circle cx="200" cy="142" r="72" fill="none" stroke="#8250DF" stroke-width="24" stroke-dasharray="16.38 436.01" stroke-dashoffset="-389.88" transform="rotate(-90 200 142)"/>
+    <circle cx="200" cy="142" r="72" fill="none" stroke="#7EE787" stroke-width="24" stroke-dasharray="5.42 446.97" stroke-dashoffset="-409.26" transform="rotate(-90 200 142)"/>
+    <circle cx="200" cy="142" r="72" fill="none" stroke="#2EA043" stroke-width="24" stroke-dasharray="5.29 447.10" stroke-dashoffset="-417.67" transform="rotate(-90 200 142)"/>
+    <circle cx="200" cy="142" r="72" fill="none" stroke="#6E7681" stroke-width="24" stroke-dasharray="23.43 428.96" stroke-dashoffset="-425.96" transform="rotate(-90 200 142)"/>
     <text x="200" y="144" class="big" text-anchor="middle">49%</text>
     <text x="200" y="164" class="small" text-anchor="middle">JavaScript</text>
   </g>

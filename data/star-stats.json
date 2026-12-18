@@ -2,7 +2,7 @@
   "owner": "ayushcmd",
   "generated": "2026-12-18",
   "totals": {
-    "stars": 1193,
+    "stars": 1194,
     "repositories": 45,
     "starred_repositories": 41
   },
@@ -12,7 +12,7 @@
   },
   "change": {
     "since": "2026-12-17",
-    "stars": 0
+    "stars": 1
   },
   "repositories": [
     {
@@ -40,12 +40,12 @@
       "stars": 72
     },
     {
-      "name": "fitoglobe",
+      "name": "air-atlas",
       "stars": 71
     },
     {
-      "name": "air-atlas",
-      "stars": 70
+      "name": "fitoglobe",
+      "stars": 71
     },
     {
       "name": "atmos-grid",
@@ -315,7 +315,7 @@
     },
     {
       "date": "2026-12-18",
-      "stars": 1193
+      "stars": 1194
     }
   ]
 }

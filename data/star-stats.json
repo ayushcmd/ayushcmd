@@ -2,7 +2,7 @@
   "owner": "ayushcmd",
   "generated": "2026-12-19",
   "totals": {
-    "stars": 1217,
+    "stars": 1215,
     "repositories": 45,
     "starred_repositories": 41
   },
@@ -12,7 +12,7 @@
   },
   "change": {
     "since": "2026-12-18",
-    "stars": 23
+    "stars": 21
   },
   "repositories": [
     {
@@ -29,7 +29,7 @@
     },
     {
       "name": "commoditychain",
-      "stars": 87
+      "stars": 86
     },
     {
       "name": "india-crime-analytics",
@@ -45,7 +45,7 @@
     },
     {
       "name": "fitoglobe",
-      "stars": 71
+      "stars": 70
     },
     {
       "name": "atmos-grid",
@@ -315,7 +315,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 1217
+      "stars": 1215
     }
   ]
 }

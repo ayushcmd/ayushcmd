@@ -2,26 +2,26 @@
   "owner": "ayushcmd",
   "generated": "2026-12-24",
   "totals": {
-    "stars": 1247,
+    "stars": 1251,
     "repositories": 45,
     "starred_repositories": 41
   },
   "top_repository": {
     "name": "dollar-hegemony",
-    "stars": 153
+    "stars": 155
   },
   "change": {
     "since": "2026-12-23",
-    "stars": 7
+    "stars": 11
   },
   "repositories": [
     {
       "name": "dollar-hegemony",
-      "stars": 153
+      "stars": 155
     },
     {
       "name": "gh-insights",
-      "stars": 103
+      "stars": 105
     },
     {
       "name": "cloud_monitor",
@@ -315,7 +315,7 @@
     },
     {
       "date": "2026-12-24",
-      "stars": 1247
+      "stars": 1251
     }
   ]
 }

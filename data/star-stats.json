@@ -1,8 +1,8 @@
 {
   "owner": "ayushcmd",
-  "generated": "2026-12-24",
+  "generated": "2026-12-25",
   "totals": {
-    "stars": 1250,
+    "stars": 1251,
     "repositories": 45,
     "starred_repositories": 41
   },
@@ -11,8 +11,8 @@
     "stars": 155
   },
   "change": {
-    "since": "2026-12-23",
-    "stars": 10
+    "since": "2026-12-24",
+    "stars": 1
   },
   "repositories": [
     {
@@ -33,7 +33,7 @@
     },
     {
       "name": "air-atlas",
-      "stars": 84
+      "stars": 85
     },
     {
       "name": "india-crime-analytics",
@@ -198,10 +198,6 @@
   ],
   "history": [
     {
-      "date": "2026-11-25",
-      "stars": 622
-    },
-    {
       "date": "2026-11-26",
       "stars": 634
     },
@@ -316,6 +312,10 @@
     {
       "date": "2026-12-24",
       "stars": 1250
+    },
+    {
+      "date": "2026-12-25",
+      "stars": 1251
     }
   ]
 }

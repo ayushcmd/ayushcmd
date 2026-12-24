@@ -2,7 +2,7 @@
   "owner": "ayushcmd",
   "generated": "2026-12-24",
   "totals": {
-    "stars": 1251,
+    "stars": 1250,
     "repositories": 45,
     "starred_repositories": 41
   },
@@ -12,7 +12,7 @@
   },
   "change": {
     "since": "2026-12-23",
-    "stars": 11
+    "stars": 10
   },
   "repositories": [
     {
@@ -21,7 +21,7 @@
     },
     {
       "name": "gh-insights",
-      "stars": 105
+      "stars": 104
     },
     {
       "name": "cloud_monitor",
@@ -315,7 +315,7 @@
     },
     {
       "date": "2026-12-24",
-      "stars": 1251
+      "stars": 1250
     }
   ]
 }

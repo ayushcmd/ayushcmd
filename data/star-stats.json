@@ -1,23 +1,23 @@
 {
   "owner": "ayushcmd",
-  "generated": "2026-12-25",
+  "generated": "2026-12-26",
   "totals": {
-    "stars": 1255,
+    "stars": 1258,
     "repositories": 45,
     "starred_repositories": 41
   },
   "top_repository": {
     "name": "dollar-hegemony",
-    "stars": 156
+    "stars": 158
   },
   "change": {
-    "since": "2026-12-24",
-    "stars": 5
+    "since": "2026-12-25",
+    "stars": 3
   },
   "repositories": [
     {
       "name": "dollar-hegemony",
-      "stars": 156
+      "stars": 158
     },
     {
       "name": "gh-insights",
@@ -33,7 +33,7 @@
     },
     {
       "name": "air-atlas",
-      "stars": 86
+      "stars": 87
     },
     {
       "name": "india-crime-analytics",
@@ -198,10 +198,6 @@
   ],
   "history": [
     {
-      "date": "2026-11-26",
-      "stars": 634
-    },
-    {
       "date": "2026-11-27",
       "stars": 643
     },
@@ -316,6 +312,10 @@
     {
       "date": "2026-12-25",
       "stars": 1255
+    },
+    {
+      "date": "2026-12-26",
+      "stars": 1258
     }
   ]
 }

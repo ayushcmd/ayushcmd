@@ -1,9 +1,9 @@
 {
   "generated": "2026-12-26",
   "totals": {
-    "authored_lines": 441746,
-    "live_lines": 396316,
-    "authored_last_30_days": 49903,
+    "authored_lines": 443389,
+    "live_lines": 397834,
+    "authored_last_30_days": 51546,
     "repositories": 48,
     "public": 40,
     "private": 8
@@ -36,8 +36,8 @@
     {
       "name": "portfolio",
       "private": true,
-      "live_lines": 19623,
-      "authored_lines": 32016
+      "live_lines": 21141,
+      "authored_lines": 33659
     },
     {
       "name": "arcade-world",
@@ -49,11 +49,11 @@
   "languages": [
     {
       "name": "TypeScript",
-      "lines": 125595
+      "lines": 127018
     },
     {
       "name": "JavaScript",
-      "lines": 124512
+      "lines": 124597
     },
     {
       "name": "Python",
@@ -61,7 +61,7 @@
     },
     {
       "name": "CSS",
-      "lines": 30771
+      "lines": 30781
     },
     {
       "name": "Java",
@@ -119,7 +119,7 @@
     },
     {
       "month": "2026-12",
-      "lines": 32679
+      "lines": 34322
     }
   ]
 }

@@ -2,26 +2,26 @@
   "owner": "ayushcmd",
   "generated": "2026-12-27",
   "totals": {
-    "stars": 1269,
-    "repositories": 45,
+    "stars": 1270,
+    "repositories": 46,
     "starred_repositories": 41
   },
   "top_repository": {
     "name": "dollar-hegemony",
-    "stars": 159
+    "stars": 160
   },
   "change": {
     "since": "2026-12-26",
-    "stars": 3
+    "stars": 4
   },
   "repositories": [
     {
       "name": "dollar-hegemony",
-      "stars": 159
+      "stars": 160
     },
     {
       "name": "gh-insights",
-      "stars": 107
+      "stars": 108
     },
     {
       "name": "commoditychain",
@@ -37,7 +37,7 @@
     },
     {
       "name": "india-crime-analytics",
-      "stars": 84
+      "stars": 83
     },
     {
       "name": "go-green",
@@ -194,6 +194,10 @@
     {
       "name": "Rishi85210",
       "stars": 0
+    },
+    {
+      "name": "true-tour",
+      "stars": 0
     }
   ],
   "history": [
@@ -315,7 +319,7 @@
     },
     {
       "date": "2026-12-27",
-      "stars": 1269
+      "stars": 1270
     }
   ]
 }

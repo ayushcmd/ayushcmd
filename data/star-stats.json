@@ -2,77 +2,77 @@
   "owner": "ayushcmd",
   "generated": "2026-12-28",
   "totals": {
-    "stars": 1275,
+    "stars": 1266,
     "repositories": 46,
     "starred_repositories": 41
   },
   "top_repository": {
     "name": "dollar-hegemony",
-    "stars": 161
+    "stars": 163
   },
   "change": {
     "since": "2026-12-27",
-    "stars": 5
+    "stars": -4
   },
   "repositories": [
     {
       "name": "dollar-hegemony",
-      "stars": 161
+      "stars": 163
     },
     {
       "name": "gh-insights",
-      "stars": 109
+      "stars": 108
     },
     {
       "name": "commoditychain",
-      "stars": 96
-    },
-    {
-      "name": "cloud_monitor",
-      "stars": 92
+      "stars": 95
     },
     {
       "name": "air-atlas",
       "stars": 91
     },
     {
+      "name": "cloud_monitor",
+      "stars": 91
+    },
+    {
       "name": "india-crime-analytics",
-      "stars": 83
+      "stars": 82
     },
     {
       "name": "go-green",
-      "stars": 74
+      "stars": 73
     },
     {
       "name": "fitoglobe",
-      "stars": 70
-    },
-    {
-      "name": "atmos-grid",
       "stars": 69
     },
     {
-      "name": "octoverse-2026",
+      "name": "atmos-grid",
       "stars": 68
     },
     {
+      "name": "octoverse-2026",
+      "stars": 67
+    },
+    {
       "name": "AyushLM",
-      "stars": 60
+      "stars": 59
     },
     {
       "name": "badge-quest",
-      "stars": 49
+      "stars": 48
     },
     {
       "name": "open-workers",
       "stars": 46
     },
     {
-      "name": "nettracker",
-      "stars": 42
+      "name": "cargo-vision-ai",
+      "stars": 41
     },
     {
-      "name": "cargo-vision-ai",
+      "name": "nettracker",
       "stars": 41
     },
     {
@@ -319,7 +319,7 @@
     },
     {
       "date": "2026-12-28",
-      "stars": 1275
+      "stars": 1266
     }
   ]
 }

@@ -1,8 +1,8 @@
 {
   "owner": "ayushcmd",
-  "generated": "2026-12-29",
+  "generated": "2026-12-30",
   "totals": {
-    "stars": 1301,
+    "stars": 1322,
     "repositories": 47,
     "starred_repositories": 41
   },
@@ -11,8 +11,8 @@
     "stars": 165
   },
   "change": {
-    "since": "2026-12-28",
-    "stars": 35
+    "since": "2026-12-29",
+    "stars": 21
   },
   "repositories": [
     {
@@ -76,16 +76,16 @@
       "stars": 41
     },
     {
-      "name": "rob-links",
-      "stars": 25
+      "name": "ajourneytotommorow",
+      "stars": 29
     },
     {
       "name": "waytodoomsday",
-      "stars": 19
+      "stars": 29
     },
     {
-      "name": "ajourneytotommorow",
-      "stars": 18
+      "name": "rob-links",
+      "stars": 25
     },
     {
       "name": "my-site-description",
@@ -206,10 +206,6 @@
   ],
   "history": [
     {
-      "date": "2026-11-30",
-      "stars": 703
-    },
-    {
       "date": "2026-12-01",
       "stars": 736
     },
@@ -324,6 +320,10 @@
     {
       "date": "2026-12-29",
       "stars": 1301
+    },
+    {
+      "date": "2026-12-30",
+      "stars": 1322
     }
   ]
 }

@@ -1,27 +1,27 @@
 {
   "owner": "ayushcmd",
-  "generated": "2026-12-28",
+  "generated": "2026-12-29",
   "totals": {
-    "stars": 1266,
+    "stars": 1270,
     "repositories": 46,
     "starred_repositories": 41
   },
   "top_repository": {
     "name": "dollar-hegemony",
-    "stars": 163
+    "stars": 164
   },
   "change": {
-    "since": "2026-12-27",
-    "stars": -4
+    "since": "2026-12-28",
+    "stars": 4
   },
   "repositories": [
     {
       "name": "dollar-hegemony",
-      "stars": 163
+      "stars": 164
     },
     {
       "name": "gh-insights",
-      "stars": 108
+      "stars": 109
     },
     {
       "name": "commoditychain",
@@ -29,7 +29,7 @@
     },
     {
       "name": "air-atlas",
-      "stars": 91
+      "stars": 93
     },
     {
       "name": "cloud_monitor",
@@ -202,10 +202,6 @@
   ],
   "history": [
     {
-      "date": "2026-11-29",
-      "stars": 656
-    },
-    {
       "date": "2026-11-30",
       "stars": 703
     },
@@ -320,6 +316,10 @@
     {
       "date": "2026-12-28",
       "stars": 1266
+    },
+    {
+      "date": "2026-12-29",
+      "stars": 1270
     }
   ]
 }

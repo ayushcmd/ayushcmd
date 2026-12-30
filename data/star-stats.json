@@ -2,7 +2,7 @@
   "owner": "ayushcmd",
   "generated": "2026-12-30",
   "totals": {
-    "stars": 1340,
+    "stars": 1347,
     "repositories": 47,
     "starred_repositories": 41
   },
@@ -12,7 +12,7 @@
   },
   "change": {
     "since": "2026-12-29",
-    "stars": 39
+    "stars": 46
   },
   "repositories": [
     {
@@ -68,6 +68,10 @@
       "stars": 46
     },
     {
+      "name": "ajourneytotommorow",
+      "stars": 41
+    },
+    {
       "name": "cargo-vision-ai",
       "stars": 41
     },
@@ -76,12 +80,8 @@
       "stars": 41
     },
     {
-      "name": "ajourneytotommorow",
-      "stars": 38
-    },
-    {
       "name": "waytodoomsday",
-      "stars": 37
+      "stars": 41
     },
     {
       "name": "rob-links",
@@ -323,7 +323,7 @@
     },
     {
       "date": "2026-12-30",
-      "stars": 1340
+      "stars": 1347
     }
   ]
 }

@@ -2,22 +2,22 @@
   "owner": "ayushcmd",
   "generated": "2026-12-31",
   "totals": {
-    "stars": 1349,
+    "stars": 1360,
     "repositories": 47,
     "starred_repositories": 41
   },
   "top_repository": {
     "name": "dollar-hegemony",
-    "stars": 165
+    "stars": 167
   },
   "change": {
     "since": "2026-12-30",
-    "stars": 2
+    "stars": 13
   },
   "repositories": [
     {
       "name": "dollar-hegemony",
-      "stars": 165
+      "stars": 167
     },
     {
       "name": "gh-insights",
@@ -25,7 +25,7 @@
     },
     {
       "name": "commoditychain",
-      "stars": 96
+      "stars": 95
     },
     {
       "name": "air-atlas",
@@ -64,16 +64,16 @@
       "stars": 48
     },
     {
-      "name": "open-workers",
-      "stars": 46
-    },
-    {
       "name": "ajourneytotommorow",
-      "stars": 42
+      "stars": 47
     },
     {
       "name": "waytodoomsday",
-      "stars": 42
+      "stars": 47
+    },
+    {
+      "name": "open-workers",
+      "stars": 46
     },
     {
       "name": "cargo-vision-ai",
@@ -323,7 +323,7 @@
     },
     {
       "date": "2026-12-31",
-      "stars": 1349
+      "stars": 1360
     }
   ]
 }

@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-31",
+  "generated": "2027-01-01",
   "totals": {
     "authored_lines": 455089,
     "live_lines": 406544,
-    "authored_last_30_days": 46022,
+    "authored_last_30_days": 30895,
     "repositories": 52,
     "public": 43,
     "private": 9
@@ -74,10 +74,6 @@
   ],
   "monthly_authored": [
     {
-      "month": "2026-01",
-      "lines": 0
-    },
-    {
       "month": "2026-02",
       "lines": 900
     },
@@ -120,6 +116,10 @@
     {
       "month": "2026-12",
       "lines": 46022
+    },
+    {
+      "month": "2027-01",
+      "lines": 0
     }
   ]
 }

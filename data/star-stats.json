@@ -2,8 +2,8 @@
   "owner": "ayushcmd",
   "generated": "2027-01-01",
   "totals": {
-    "stars": 1367,
-    "repositories": 47,
+    "stars": 1372,
+    "repositories": 48,
     "starred_repositories": 41
   },
   "top_repository": {
@@ -12,7 +12,7 @@
   },
   "change": {
     "since": "2026-12-31",
-    "stars": 2
+    "stars": 7
   },
   "repositories": [
     {
@@ -60,12 +60,12 @@
       "stars": 59
     },
     {
-      "name": "ajourneytotommorow",
-      "stars": 49
+      "name": "waytodoomsday",
+      "stars": 52
     },
     {
-      "name": "waytodoomsday",
-      "stars": 49
+      "name": "ajourneytotommorow",
+      "stars": 51
     },
     {
       "name": "badge-quest",
@@ -178,6 +178,10 @@
     {
       "name": "system-design-notes",
       "stars": 2
+    },
+    {
+      "name": "github-wrapped-2026",
+      "stars": 0
     },
     {
       "name": "lang-hunt",
@@ -323,7 +327,7 @@
     },
     {
       "date": "2027-01-01",
-      "stars": 1367
+      "stars": 1372
     }
   ]
 }

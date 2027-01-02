@@ -1,23 +1,23 @@
 {
   "owner": "ayushcmd",
-  "generated": "2027-01-02",
+  "generated": "2027-01-03",
   "totals": {
-    "stars": 1388,
+    "stars": 1392,
     "repositories": 48,
     "starred_repositories": 41
   },
   "top_repository": {
     "name": "dollar-hegemony",
-    "stars": 170
+    "stars": 171
   },
   "change": {
-    "since": "2027-01-01",
-    "stars": 10
+    "since": "2027-01-02",
+    "stars": 4
   },
   "repositories": [
     {
       "name": "dollar-hegemony",
-      "stars": 170
+      "stars": 171
     },
     {
       "name": "gh-insights",
@@ -57,15 +57,15 @@
     },
     {
       "name": "ajourneytotommorow",
-      "stars": 59
+      "stars": 60
+    },
+    {
+      "name": "waytodoomsday",
+      "stars": 60
     },
     {
       "name": "AyushLM",
       "stars": 59
-    },
-    {
-      "name": "waytodoomsday",
-      "stars": 58
     },
     {
       "name": "badge-quest",
@@ -210,10 +210,6 @@
   ],
   "history": [
     {
-      "date": "2026-12-04",
-      "stars": 835
-    },
-    {
       "date": "2026-12-05",
       "stars": 942
     },
@@ -328,6 +324,10 @@
     {
       "date": "2027-01-02",
       "stars": 1388
+    },
+    {
+      "date": "2027-01-03",
+      "stars": 1392
     }
   ]
 }
